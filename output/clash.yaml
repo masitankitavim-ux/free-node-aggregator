@@ -19,46 +19,26 @@ dns:
   - https://8.8.8.8/dns-query
 proxies:
 - cipher: aes-256-gcm
-  name: 🇺🇸 US | 🟢52ms | ermaozi-yaml-001
+  name: 🇺🇸 US | 🟢53ms | ermaozi-yaml-001
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 23.150.152.38
   type: ss
-- cipher: aes-256-gcm
-  name: 🇺🇸 US | 🟢53ms | ermaozi-yaml-002
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 137.184.89.151
-  type: ss
-- name: 🇺🇸 US | 🟢69ms | mahdibland-003
+- name: 🇺🇸 US | 🟢67ms | mahdibland-002
   type: ss
   server: 169.197.142.68
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇺🇸 US | 🟢82ms | ermaozi-004
-  type: hysteria2
-  server: 173.249.207.119
-  port: 443
-  password: eed27b90bb03e8109a86930a70a718b9d4c04cabcc0bf1a4
-  sni: cfg.summerleaf.me
-  skip-cert-verify: true
-- name: 🇺🇸 US | 🟢90ms | mahdibland-005
+- name: 🇺🇸 US | 🟢90ms | mahdibland-003
   type: ss
   server: 95.215.201.18
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇺🇸 US | 🟢91ms | mahdibland-006
-  type: ss
-  server: 173.244.56.9
-  port: 443
-  cipher: aes-128-gcm
-  password: shadowsocks
-  udp: true
-- name: 🇺🇸 US | 🟢94ms | mahdibland-007
+- name: 🇺🇸 US | 🟢90ms | mahdibland-004
   type: vmess
   server: 154.9.249.77
   port: 20244
@@ -71,7 +51,7 @@ proxies:
     path: /b085d8e6
     headers:
       Host: 154.9.249.77
-- name: 🇺🇸 US | 🟢95ms | mahdibland-008
+- name: 🇺🇸 US | 🟢92ms | mahdibland-005
   type: ss
   server: 173.244.56.6
   port: 443
@@ -79,14 +59,34 @@ proxies:
   password: shadowsocks
   udp: true
 - cipher: aes-256-gcm
-  name: 🇺🇸 US | 🟢113ms | ermaozi-yaml-009
+  name: 🇺🇸 US | 🟢94ms | ermaozi-yaml-006
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 137.184.89.151
+  type: ss
+- name: 🇺🇸 US | 🟢94ms | mahdibland-007
+  type: ss
+  server: 173.244.56.9
+  port: 443
+  cipher: aes-128-gcm
+  password: shadowsocks
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇺🇸 US | 🟢114ms | ermaozi-yaml-008
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 38.128.66.32
   type: ss
-- name: 🇺🇸 US | 🟢122ms | mahdibland-010
+- name: 🇺🇸 US | 🟢116ms | mahdibland-009
   type: ss
   server: 216.106.178.169
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸 US | 🟢122ms | mahdibland-010
+  type: ss
+  server: 38.121.43.231
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -100,330 +100,154 @@ proxies:
   udp: true
 - name: 🇺🇸 US | 🟢125ms | mahdibland-012
   type: ss
-  server: 38.121.43.231
+  server: 38.121.43.225
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇺🇸 US | 🟢125ms | mahdibland-013
+- cipher: aes-256-gcm
+  name: 🇺🇸 US | 🟢138ms | ermaozi-yaml-013
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 149.40.57.134
+  type: ss
+- name: 🇺🇸 US | 🟢139ms | mahdibland-014
   type: ss
   server: 38.91.100.39
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇺🇸 US | 🟢125ms | mahdibland-014
-  type: ss
-  server: 38.121.43.225
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 US | 🟢127ms | mahdibland-015
-  type: ss
-  server: 38.121.43.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- cipher: aes-256-gcm
-  name: 🏳 XX | 🟢137ms | ermaozi-yaml-016
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 149.40.57.134
-  type: ss
-- name: 🇺🇸 US | 🟢138ms | mahdibland-017
-  type: ss
-  server: 149.40.57.138
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 US | 🟢140ms | mahdibland-018
-  type: ss
-  server: 38.22.17.129
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 US | 🟢140ms | mahdibland-019
-  type: ss
-  server: 172.111.38.72
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 US | 🟢142ms | mahdibland-020
+- name: 🇺🇸 US | 🟢141ms | mahdibland-015
   type: ss
   server: 167.88.63.99
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇺🇸 US | 🟢145ms | mahdibland-021
+- name: 🇺🇸 US | 🟢142ms | mahdibland-016
   type: ss
   server: 38.22.17.219
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇺🇸 US | 🟢145ms | mahdibland-022
+- name: 🇺🇸 US | 🟢143ms | mahdibland-017
   type: ss
-  server: 149.40.57.133
+  server: 172.111.38.72
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇺🇸 US | 🟢146ms | mahdibland-023
-  type: ss
-  server: 193.151.163.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇨🇦 CA | 🟢147ms | mahdibland-024
+- name: 🇨🇦 CA | 🟢150ms | mahdibland-018
   type: ss
   server: 137.184.174.93
   port: 8080
   cipher: rc4-md5
   password: 14fFPrbezE3HDZzsMOr6
   udp: true
-- name: 🇺🇸 US | 🟢155ms | mahdibland-025
-  type: ss
-  server: 185.230.230.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 US | 🟢156ms | mahdibland-026
-  type: ss
-  server: 138.197.89.234
-  port: 28960
-  cipher: chacha20-ietf-poly1305
-  password: DZRy4Q3QH0jUGfKFl2jDCZ
-  udp: true
-- name: 🇺🇸 US | 🟢157ms | mahdibland-027
-  type: ss
-  server: 45.86.51.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 US | 🟢157ms | mahdibland-028
+- name: 🇺🇸 US | 🟢151ms | mahdibland-019
   type: ss
   server: 198.98.53.130
   port: 443
   cipher: chacha20-ietf-poly1305
   password: eDfN7SODQceIOmIAbtJJtK
   udp: true
-- name: 🇺🇸 US | 🟢160ms | mahdibland-029
+- name: 🇺🇸 US | 🟢152ms | mahdibland-020
   type: ss
-  server: 15.204.247.244
-  port: 443
-  cipher: aes-256-gcm
-  password: pKEW8JPByTVTLtM
-  udp: true
-- name: 🇺🇸 US | 🟢164ms | mahdibland-030
-  type: ss
-  server: 193.151.160.9
+  server: 193.151.163.18
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇺🇸 US | 🟢166ms | mahdibland-031
+- name: 🇺🇸 US | 🟢152ms | mahdibland-021
+  type: ss
+  server: 149.40.57.138
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸 US | 🟢155ms | mahdibland-022
+  type: ss
+  server: 45.86.51.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇨🇦 CA | 🟢156ms | ermaozi-yaml-023
+  password: kDWvXYZoTBcGkC4
+  port: 8882
+  server: 51.222.136.236
+  type: ss
+- name: 🇺🇸 US | 🟢156ms | mahdibland-024
+  type: ss
+  server: 185.230.230.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸 US | 🟢159ms | mahdibland-025
+  type: ss
+  server: 38.22.17.129
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸 US | 🟢159ms | mahdibland-026
+  type: ss
+  server: 138.197.89.234
+  port: 28960
+  cipher: chacha20-ietf-poly1305
+  password: DZRy4Q3QH0jUGfKFl2jDCZ
+  udp: true
+- name: 🇺🇸 US | 🟢162ms | mahdibland-027
+  type: ss
+  server: 149.40.57.133
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸 US | 🟢164ms | mahdibland-028
   type: ss
   server: 162.251.62.31
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇺🇸 US | 🟢167ms | mahdibland-032
+- name: 🇺🇸 US | 🟢167ms | mahdibland-029
   type: ss
   server: 193.151.160.18
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇺🇸 US | 🟢168ms | mahdibland-033
-  type: ss
-  server: 84.20.27.183
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇺🇸 US | 🟢172ms | ermaozi-yaml-034
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 38.91.107.188
-  type: ss
-- name: 🇯🇵 JP | 🟢232ms | mahdibland-035
-  type: ss
-  server: jpa.123069.xyz
-  port: 53758
-  cipher: aes-128-gcm
-  password: Bwlqh7GcFB
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇯🇵 JP | 🟢241ms | ermaozi-yaml-036
-  password: '123456'
-  port: 5555
-  server: 8.216.8.135
-  type: ss
-  udp: true
-- name: 🇯🇵 JP | 🟢263ms | mfuu-yaml-037
-  server: 47.91.15.175
-  port: 5555
-  type: ss
-  cipher: aes-256-gcm
-  password: 123456
-- cipher: aes-256-gcm
-  name: 🇯🇵 JP | 🟢276ms | ermaozi-yaml-038
-  password: 3eOFeNssde7PYYMv
-  port: 80
-  server: 84.247.155.196
-  type: ss
-- name: 🇳🇱 NL | 🟢283ms | mahdibland-039
-  type: ss
-  server: 108.181.124.226
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: 6daLqV3AjUb3
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇬🇧 GB | 🟢289ms | ermaozi-yaml-040
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 185.176.206.9
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇬🇧 GB | 🟢295ms | ermaozi-yaml-041
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 38.114.120.221
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇭🇰 HK | 🟢295ms | ermaozi-yaml-042
-  password: DdJqjGAQ8QZzgSOn4rU/KG3zsNm+SVrDE3wMWxVlHt8=
-  port: 10612
-  server: 47.242.116.137
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇬🇧 GB | 🟢298ms | ermaozi-yaml-043
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 142.202.51.22
-  type: ss
-- cipher: aes-256-gcm
-  name: 🏳 XX | 🟡303ms | ermaozi-yaml-044
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 151.241.19.29
-  type: ss
-- name: 🇺🇸 US | 🟡303ms | mahdibland-045
-  type: vmess
-  server: 169.197.141.159
-  port: 443
-  uuid: ee716238-0808-4db5-a6be-145dab475114
-  alterId: 0
+- alterId: 0
   cipher: auto
-  udp: true
-  tls: true
-  servername: avgobeat.org
-  network: ws
-  ws-opts:
-    path: /linkvws
+  http-opts:
     headers:
-      Host: avgobeat.org
-- name: 🏳 XX | 🟡305ms | ermaozi-yaml-046
-  port: 4443
-  server: 57.129.131.200
+      Host:
+      - down-cdn.dingtalk.com
+    method: GET
+    path:
+    - /x
+  name: 🇺🇸 US | 🟢177ms | ermaozi-yaml-030
+  network: http
+  port: 52080
+  server: 172.245.106.236
+  skip-cert-verify: true
   tls: false
-  type: vless
-  uuid: d300b913-0df9-47f9-a3eb-fec6bb879872
-- name: 🇺🇸 US | 🟡305ms | mahdibland-047
+  type: vmess
+  udp: true
+  uuid: 069b590d-895b-4707-bf71-7c204c3f6e77
+- name: 🇺🇸 US | 🟢210ms | mahdibland-031
   type: ss
-  server: 15.204.246.132
-  port: 7307
+  server: 15.204.233.41
+  port: 8882
   cipher: aes-256-gcm
-  password: FoOiGlkAA9yPEGP
+  password: kDWvXYZoTBcGkC4
   udp: true
-- cipher: aes-256-gcm
-  name: 🇳🇱 NL | 🟡309ms | ermaozi-yaml-048
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 151.241.19.36
-  type: ss
-- name: 🇳🇱 NL | 🟡312ms | mahdibland-049
-  type: ss
-  server: 193.29.139.168
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: QCXDxuDlTTMD7jtgHUjIoj
-  udp: true
-- name: 🇳🇱 NL | 🟡312ms | mahdibland-050
-  type: ss
-  server: 193.29.139.223
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-- name: 🇬🇧 GB | 🟡312ms | mahdibland-051
-  type: ss
-  server: 82.38.31.199
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-- name: 🇳🇱 NL | 🟡313ms | mahdibland-052
-  type: ss
-  server: 193.29.139.147
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-- name: 🇬🇧 GB | 🟡313ms | mahdibland-053
-  type: ss
-  server: 82.38.31.212
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-- cipher: chacha20-ietf-poly1305
-  name: 🇳🇱 NL | 🟡314ms | ermaozi-yaml-054
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  port: 8080
-  server: 193.29.139.198
-  type: ss
-- name: 🇳🇱 NL | 🟡321ms | mahdibland-055
-  type: ss
-  server: 109.201.152.181
-  port: 443
-  cipher: aes-128-cfb
-  password: shadowsocks
-  udp: true
-- name: 🇬🇧 GB | 🟡322ms | mahdibland-056
-  type: ss
-  server: 82.38.31.180
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-- name: 🇬🇧 GB | 🟡322ms | mahdibland-057
-  type: ss
-  server: 82.38.31.205
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-- name: 🇬🇧 GB | 🟡322ms | mahdibland-058
-  type: ss
-  server: 82.38.31.49
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: oZIoA69Q8yhcQV8ka3Pa3A
-  udp: true
-- name: 🇺🇸 US | 🟡323ms | ermaozi-yaml-059
+- name: 🇺🇸 US | 🟢213ms | ermaozi-yaml-032
   network: ws
   port: 30016
   server: uspanel.unixzone.us
@@ -435,56 +259,325 @@ proxies:
     headers:
       Host: uspanel.unixzone.us
     path: /usserver
-- name: 🇬🇧 GB | 🟡323ms | mahdibland-060
+- name: 🇯🇵 JP | 🟢226ms | mahdibland-033
   type: ss
-  server: 82.38.31.202
+  server: jpa.123069.xyz
+  port: 53758
+  cipher: aes-128-gcm
+  password: Bwlqh7GcFB
+  udp: true
+- name: 🇯🇵 JP | 🟢233ms | nomorewalls-034
+  type: ss
+  server: 8.216.17.52
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 JP | 🟢234ms | nomorewalls-035
+  type: ss
+  server: 8.211.174.60
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 JP | 🟢235ms | nomorewalls-036
+  type: ss
+  server: 8.216.9.151
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇯🇵 JP | 🟢238ms | ermaozi-yaml-037
+  password: '123456'
+  port: 5555
+  server: 47.245.40.193
+  type: ss
+- name: 🇯🇵 JP | 🟢238ms | nomorewalls-038
+  type: ss
+  server: 8.216.14.14
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 JP | 🟢239ms | nomorewalls-039
+  type: ss
+  server: 8.209.253.213
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 JP | 🟢242ms | nomorewalls-040
+  type: ss
+  server: 8.216.9.42
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 JP | 🟢242ms | nomorewalls-041
+  type: ss
+  server: 8.216.6.19
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 JP | 🟢245ms | nomorewalls-042
+  type: ss
+  server: 8.216.18.170
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 JP | 🟢258ms | mfuu-yaml-043
+  server: 47.91.15.175
+  port: 5555
+  type: ss
+  cipher: aes-256-gcm
+  password: 123456
+- name: 🇯🇵 JP | 🟢259ms | mahdibland-044
+  type: ss
+  server: 168.138.205.100
+  port: 53758
+  cipher: aes-128-gcm
+  password: Bwlqh7GcFB
+  udp: true
+- name: 🇯🇵 JP | 🟢260ms | nomorewalls-045
+  type: ss
+  server: 8.216.9.217
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 JP | 🟢263ms | nomorewalls-046
+  type: ss
+  server: 47.74.17.125
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 JP | 🟢266ms | nomorewalls-047
+  type: ss
+  server: 8.216.15.30
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 JP | 🟢267ms | nomorewalls-048
+  type: ss
+  server: 8.216.7.10
+  port: 6666
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 JP | 🟢267ms | nomorewalls-049
+  type: ss
+  server: 8.209.249.190
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 JP | 🟢269ms | nomorewalls-050
+  type: ss
+  server: 8.216.18.167
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 JP | 🟢269ms | nomorewalls-051
+  type: ss
+  server: 8.216.18.189
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 JP | 🟢271ms | nomorewalls-052
+  type: ss
+  server: 8.216.16.102
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 JP | 🟢271ms | nomorewalls-053
+  type: ss
+  server: 8.211.130.59
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 JP | 🟢271ms | nomorewalls-054
+  type: ss
+  server: 8.216.17.189
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 JP | 🟢272ms | nomorewalls-055
+  type: ss
+  server: 8.216.9.154
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 JP | 🟢272ms | nomorewalls-056
+  type: ss
+  server: 47.74.18.249
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇳🇱 NL | 🟢277ms | mahdibland-057
+  type: ss
+  server: 108.181.124.226
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: 6daLqV3AjUb3
+  udp: true
+- name: 🇳🇱 NL | 🟢281ms | mahdibland-yaml-058
+  server: 108.181.122.170
+  port: 443
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: CJmTCCx7Ltud
+- cipher: aes-256-gcm
+  name: 🇬🇧 GB | 🟢288ms | ermaozi-yaml-059
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 185.176.206.9
+  type: ss
+- name: 🇬🇧 GB | 🟢289ms | mahdibland-yaml-060
+  server: 66.163.117.245
+  port: 443
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: n87cM0Lv7Y3T
+- name: 🇺🇸 US | 🟢296ms | ermaozi-061
+  type: vmess
+  server: 107.172.3.234
+  port: 8443
+  uuid: f05aa8f7-2dea-41d8-abbe-425de0eca7dd
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: ws
+  ws-opts:
+    path: /609f98eb5e487534
+- cipher: aes-256-gcm
+  name: 🇬🇧 GB | 🟢297ms | ermaozi-yaml-062
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 142.202.51.22
+  type: ss
+- name: 🇳🇱 NL | 🟢298ms | mahdibland-063
+  type: ss
+  server: 109.201.152.181
+  port: 443
+  cipher: aes-128-cfb
+  password: shadowsocks
+  udp: true
+- name: 🇩🇪 DE | 🟢299ms | mahdibland-yaml-064
+  server: 185.176.204.18
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- cipher: aes-256-gcm
+  name: 🇬🇧 GB | 🟡303ms | ermaozi-yaml-065
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 38.114.120.221
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇳🇱 NL | 🟡304ms | ermaozi-yaml-066
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 151.241.19.36
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇳🇱 NL | 🟡306ms | ermaozi-yaml-067
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 151.241.19.29
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇬🇧 GB | 🟡309ms | ermaozi-yaml-068
+  password: RexnBgU7EV5ADxG
+  port: 7001
+  server: 94.156.250.148
+  type: ss
+- name: 🇳🇱 NL | 🟡310ms | mahdibland-069
+  type: ss
+  server: 193.29.139.223
   port: 8080
   cipher: chacha20-ietf-poly1305
   password: k1dBOmOB4oqi7Ump37a1bQ
   udp: true
-- name: 🇬🇧 GB | 🟡323ms | mahdibland-061
+- name: 🇬🇧 GB | 🟡312ms | mahdibland-070
+  type: ss
+  server: 82.38.31.218
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+- name: 🇩🇪 DE | 🟡313ms | mahdibland-yaml-071
+  server: 136.176.66.193
+  port: 443
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: SWBJ2eOCrLJkAAA
+- cipher: chacha20-ietf-poly1305
+  name: 🇳🇱 NL | 🟡317ms | ermaozi-yaml-072
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  port: 8080
+  server: 82.38.31.207
+  type: ss
+- cipher: chacha20-ietf-poly1305
+  name: 🇳🇱 NL | 🟡321ms | ermaozi-yaml-073
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+  port: 8080
+  server: 178.83.185.156
+  type: ss
+- name: 🇬🇧 GB | 🟡321ms | mahdibland-074
   type: ss
   server: 82.38.31.62
   port: 8080
   cipher: chacha20-ietf-poly1305
   password: oZIoA69Q8yhcQV8ka3Pa3A
   udp: true
-- name: 🇬🇧 GB | 🟡323ms | mahdibland-062
+- cipher: chacha20-ietf-poly1305
+  name: 🇳🇱 NL | 🟡322ms | ermaozi-yaml-075
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  port: 8080
+  server: 193.29.139.198
   type: ss
-  server: 82.38.31.48
+- name: 🇬🇧 GB | 🟡322ms | mahdibland-076
+  type: ss
+  server: 82.38.31.66
   port: 8080
   cipher: chacha20-ietf-poly1305
   password: oZIoA69Q8yhcQV8ka3Pa3A
   udp: true
-- name: 🇬🇧 GB | 🟡324ms | mahdibland-063
+- name: 🇬🇧 GB | 🟡323ms | mahdibland-077
   type: ss
-  server: 82.38.31.61
+  server: 82.38.31.35
   port: 8080
   cipher: chacha20-ietf-poly1305
   password: oZIoA69Q8yhcQV8ka3Pa3A
   udp: true
-- name: 🇬🇧 GB | 🟡324ms | mahdibland-064
+- name: 🇬🇧 GB | 🟡323ms | mahdibland-078
   type: ss
-  server: 82.38.31.47
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: oZIoA69Q8yhcQV8ka3Pa3A
-  udp: true
-- name: 🇬🇧 GB | 🟡325ms | mahdibland-065
-  type: ss
-  server: 82.38.31.217
+  server: 82.38.31.176
   port: 8080
   cipher: chacha20-ietf-poly1305
   password: k1dBOmOB4oqi7Ump37a1bQ
   udp: true
-- name: 🇬🇧 GB | 🟡325ms | mahdibland-066
+- name: 🇬🇧 GB | 🟡323ms | mahdibland-079
   type: ss
-  server: 82.38.31.193
+  server: 82.38.31.219
   port: 8080
   cipher: chacha20-ietf-poly1305
   password: k1dBOmOB4oqi7Ump37a1bQ
   udp: true
-- name: 🇬🇧 GB | 🟡326ms | mahdibland-067
+- name: 🇬🇧 GB | 🟡324ms | mahdibland-080
   type: ss
   server: 82.38.31.187
   port: 8080
@@ -492,473 +585,456 @@ proxies:
   password: k1dBOmOB4oqi7Ump37a1bQ
   udp: true
 - cipher: chacha20-ietf-poly1305
-  name: 🇳🇱 NL | 🟡327ms | ermaozi-yaml-068
+  name: 🇳🇱 NL | 🟡325ms | ermaozi-yaml-081
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+  port: 443
+  server: 82.38.31.162
+  type: ss
+- cipher: chacha20-ietf-poly1305
+  name: 🇳🇱 NL | 🟡326ms | ermaozi-yaml-082
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  port: 8080
+  server: 82.38.31.203
+  type: ss
+- cipher: chacha20-ietf-poly1305
+  name: 🇳🇱 NL | 🟡326ms | ermaozi-yaml-083
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  port: 8080
+  server: 82.38.31.213
+  type: ss
+- cipher: chacha20-ietf-poly1305
+  name: 🇳🇱 NL | 🟡326ms | ermaozi-yaml-084
   password: k1dBOmOB4oqi7Ump37a1bQ
   port: 8080
   server: 82.38.31.178
   type: ss
-- name: 🇬🇧 GB | 🟡327ms | mahdibland-069
+- name: 🇬🇧 GB | 🟡326ms | mahdibland-085
   type: ss
-  server: 82.38.31.208
+  server: 82.38.31.193
   port: 8080
   cipher: chacha20-ietf-poly1305
   password: k1dBOmOB4oqi7Ump37a1bQ
   udp: true
-- name: 🇬🇧 GB | 🟡327ms | mahdibland-070
+- name: 🇬🇧 GB | 🟡326ms | mahdibland-086
+  type: ss
+  server: 82.38.31.61
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+  udp: true
+- name: 🇬🇧 GB | 🟡327ms | mahdibland-yaml-087
+  server: 82.38.31.198
+  port: 8080
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- cipher: aes-256-gcm
+  name: 🇫🇷 FR | 🟡328ms | ermaozi-yaml-088
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 167.17.64.22
+  type: ss
+- name: 🇬🇧 GB | 🟡328ms | mahdibland-089
+  type: ss
+  server: 82.38.31.199
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+- cipher: chacha20-ietf-poly1305
+  name: 🇳🇱 NL | 🟡329ms | ermaozi-yaml-090
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  port: 8080
+  server: 82.38.31.201
+  type: ss
+- name: 🇬🇧 GB | 🟡329ms | mahdibland-091
+  type: ss
+  server: 82.38.31.48
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+  udp: true
+- cipher: chacha20-ietf-poly1305
+  name: 🇺🇸 US | 🟡330ms | ermaozi-yaml-092
+  password: ijoUwfdnkz7mX4pWdkSpmEixTZCt2TRm1JDr4BSaBAWkLxYGoXBHXadFKY5D5ZfoVTwqsx46jCmEUDnQUizJDYrM7B5anhnu
+  port: 42878
+  server: 23.230.52.119
+  type: ss
+- name: 🇬🇧 GB | 🟡330ms | mahdibland-093
+  type: ss
+  server: 82.38.31.217
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+- name: 🇬🇧 GB | 🟡331ms | mahdibland-094
   type: ss
   server: 146.70.61.37
   port: 8080
   cipher: rc4-md5
   password: 14fFPrbezE3HDZzsMOr6
   udp: true
-- name: 🇬🇧 GB | 🟡328ms | mahdibland-071
+- cipher: aes-256-gcm
+  name: 🇫🇷 FR | 🟡333ms | ermaozi-yaml-095
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 23.162.152.22
   type: ss
-  server: 82.38.31.206
+- cipher: aes-256-gcm
+  name: 🇫🇷 FR | 🟡334ms | ermaozi-yaml-096
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 167.17.64.27
+  type: ss
+- name: 🇬🇧 GB | 🟡334ms | mahdibland-097
+  type: ss
+  server: 82.38.31.202
   port: 8080
   cipher: chacha20-ietf-poly1305
   password: k1dBOmOB4oqi7Ump37a1bQ
   udp: true
 - cipher: aes-256-gcm
-  name: 🇫🇷 FR | 🟡329ms | ermaozi-yaml-072
+  name: 🇫🇷 FR | 🟡335ms | ermaozi-yaml-098
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 167.17.64.22
+  server: 38.109.228.110
   type: ss
 - cipher: chacha20-ietf-poly1305
-  name: 🇳🇱 NL | 🟡329ms | ermaozi-yaml-073
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  port: 8080
-  server: 82.38.31.216
-  type: ss
-- name: 🇬🇧 GB | 🟡329ms | mahdibland-074
-  type: ss
-  server: 82.38.31.186
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-- cipher: chacha20-ietf-poly1305
-  name: 🏳 XX | 🟡330ms | ermaozi-yaml-075
-  password: ijoUwfdnkz7mX4pWdkSpmEixTZCt2TRm1JDr4BSaBAWkLxYGoXBHXadFKY5D5ZfoVTwqsx46jCmEUDnQUizJDYrM7B5anhnu
-  port: 42878
-  server: 23.230.52.119
-  type: ss
-- name: 🇳🇱 NL | 🟡331ms | nomorewalls-076
-  type: ss
-  server: 82.38.31.201
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-- name: 🇬🇧 GB | 🟡335ms | mahdibland-077
-  type: ss
-  server: 82.38.31.66
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: oZIoA69Q8yhcQV8ka3Pa3A
-  udp: true
-- cipher: chacha20-ietf-poly1305
-  name: 🇳🇱 NL | 🟡336ms | ermaozi-yaml-078
-  password: oZIoA69Q8yhcQV8ka3Pa3A
-  port: 8080
-  server: 82.38.31.35
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇫🇷 FR | 🟡337ms | ermaozi-yaml-079
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 172.99.189.142
-  type: ss
-- cipher: chacha20-ietf-poly1305
-  name: 🇳🇱 NL | 🟡337ms | ermaozi-yaml-080
+  name: 🇳🇱 NL | 🟡337ms | ermaozi-yaml-099
   password: oZIoA69Q8yhcQV8ka3Pa3A
   port: 8080
   server: 82.38.31.46
   type: ss
-- cipher: chacha20-ietf-poly1305
-  name: 🇳🇱 NL | 🟡337ms | ermaozi-yaml-081
-  password: oZIoA69Q8yhcQV8ka3Pa3A
-  port: 8080
-  server: 178.83.185.156
-  type: ss
-- name: 🇬🇧 GB | 🟡338ms | mahdibland-082
+- name: 🇬🇧 GB | 🟡338ms | mahdibland-100
   type: ss
   server: 82.38.31.189
   port: 8080
   cipher: chacha20-ietf-poly1305
   password: k1dBOmOB4oqi7Ump37a1bQ
   udp: true
-- cipher: aes-256-gcm
-  name: 🇫🇷 FR | 🟡339ms | ermaozi-yaml-083
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 23.162.152.22
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇫🇷 FR | 🟡339ms | ermaozi-yaml-084
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 167.17.64.27
-  type: ss
-- name: 🇬🇧 GB | 🟡339ms | mahdibland-085
-  type: ss
-  server: 82.38.31.190
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-- name: 🇬🇧 GB | 🟡339ms | mahdibland-086
-  type: ss
-  server: 82.38.31.184
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇫🇷 FR | 🟡340ms | ermaozi-yaml-087
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 38.109.228.110
-  type: ss
-- name: 🇬🇧 GB | 🟡340ms | mahdibland-088
-  type: ss
-  server: 82.38.31.194
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-- name: 🏳 XX | 🟡341ms | v2rayfree-089
-  type: ss
-  server: 202.50.253.90
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇩🇪 DE | 🟡341ms | v2rayfree-090
-  type: ss
-  server: 202.50.253.72
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- cipher: chacha20-ietf-poly1305
-  name: 🇪🇸 ES | 🟡341ms | ermaozi-yaml-091
-  password: qItG8SueYQcP
-  port: 443
-  server: 108.181.121.170
-  type: ss
-- name: 🇬🇧 GB | 🟡341ms | mahdibland-092
-  type: ss
-  server: 82.38.31.192
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-- cipher: chacha20-ietf-poly1305
-  name: 🇳🇱 NL | 🟡342ms | ermaozi-yaml-093
-  password: oZIoA69Q8yhcQV8ka3Pa3A
-  port: 443
-  server: 82.38.31.162
-  type: ss
-- cipher: chacha20-ietf-poly1305
-  name: 🇳🇱 NL | 🟡342ms | ermaozi-yaml-094
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  port: 8080
-  server: 82.38.31.203
-  type: ss
-- name: 🇬🇧 GB | 🟡342ms | mahdibland-095
-  type: ss
-  server: 82.38.31.179
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-- name: 🇬🇧 GB | 🟡342ms | mahdibland-096
+- name: 🇬🇧 GB | 🟡338ms | mahdibland-101
   type: ss
   server: 82.38.31.214
   port: 8080
   cipher: chacha20-ietf-poly1305
   password: k1dBOmOB4oqi7Ump37a1bQ
   udp: true
-- name: 🏳 XX | 🟡344ms | v2rayfree-097
+- name: 🇬🇧 GB | 🟡338ms | mahdibland-102
   type: ss
-  server: 202.50.253.45
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇩🇪 DE | 🟡344ms | v2rayfree-098
-  type: ss
-  server: 202.50.253.99
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  server: 82.38.31.49
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
   udp: true
 - cipher: aes-256-gcm
-  name: 🏳 XX | 🟡344ms | ermaozi-yaml-099
+  name: 🇫🇷 FR | 🟡339ms | ermaozi-yaml-103
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 167.17.64.175
+  server: 172.99.189.142
   type: ss
-- name: 🏳 XX | 🟡345ms | v2rayfree-100
+- name: 🇬🇧 GB | 🟡339ms | mahdibland-104
   type: ss
-  server: 202.50.253.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇨🇭 CH | 🟡345ms | ermaozi-yaml-101
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 23.166.88.127
-  type: ss
-- name: 🇯🇵 JP | 🟡346ms | mahdibland-102
-  type: vmess
-  server: 168.110.63.247
-  port: 8081
-  uuid: c3bde296-8e44-4b8c-a325-577d5b3cc7c8
-  alterId: 0
-  cipher: auto
-  udp: true
-  network: ws
-  ws-opts:
-    path: /vless
-- name: 🇬🇧 GB | 🟡347ms | mahdibland-103
-  type: ss
-  server: 82.38.31.191
+  server: 82.38.31.205
   port: 8080
   cipher: chacha20-ietf-poly1305
   password: k1dBOmOB4oqi7Ump37a1bQ
   udp: true
-- name: 🇩🇪 DE | 🟡349ms | v2rayfree-104
-  type: ss
-  server: 202.50.253.54
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
 - cipher: chacha20-ietf-poly1305
-  name: 🇦🇹 AT | 🟡349ms | ermaozi-yaml-105
-  password: AdawffFMHymlasRb0VOP3HFf7sTG5sJx
-  port: 8388
-  server: 152.53.1.57
+  name: 🇳🇱 NL | 🟡340ms | ermaozi-yaml-105
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  port: 8080
+  server: 82.38.31.181
   type: ss
+- name: 🇬🇧 GB | 🟡340ms | mahdibland-106
+  type: ss
+  server: 82.38.31.47
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+  udp: true
 - cipher: aes-256-gcm
-  name: 🇨🇭 CH | 🟡349ms | ermaozi-yaml-106
+  name: 🇫🇷 FR | 🟡341ms | ermaozi-yaml-107
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 79.127.184.104
+  server: 167.17.64.175
   type: ss
-- name: 🇩🇪 DE | 🟡350ms | v2rayfree-107
-  type: ss
-  server: 202.50.253.63
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🏳 XX | 🟡351ms | v2rayfree-108
-  type: ss
-  server: 202.50.253.27
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🏳 XX | 🟡352ms | v2rayfree-109
+- name: 🏳 XX | 🟡342ms | v2rayfree-108
   type: ss
   server: 202.50.253.81
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- cipher: aes-256-gcm
-  name: 🏳 XX | 🟡353ms | ermaozi-yaml-110
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇩🇪 DE | 🟡343ms | v2rayfree-109
+  type: ss
+  server: 202.50.253.63
   port: 19999
-  server: 82.110.60.9
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🏳 XX | 🟡345ms | v2rayfree-110
   type: ss
-- cipher: aes-128-gcm
-  name: 🇬🇧 GB | 🟡353ms | ermaozi-yaml-111
-  password: shadowsocks
-  port: 443
-  server: 141.98.101.181
-  type: ss
-- cipher: aes-128-gcm
-  name: 🇬🇧 GB | 🟡353ms | ermaozi-yaml-112
-  password: shadowsocks
-  port: 443
-  server: 141.98.101.178
-  type: ss
-- name: 🇩🇪 DE | 🟡355ms | v2rayfree-113
+  server: 202.50.253.45
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇩🇪 DE | 🟡345ms | v2rayfree-111
   type: ss
   server: 202.50.253.36
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
+- name: 🇬🇧 GB | 🟡345ms | mahdibland-112
+  type: ss
+  server: 82.38.31.192
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+- cipher: aes-128-gcm
+  name: 🇬🇧 GB | 🟡346ms | ermaozi-yaml-113
+  password: shadowsocks
+  port: 443
+  server: 141.98.101.181
+  type: ss
+- cipher: chacha20-ietf-poly1305
+  name: 🇳🇱 NL | 🟡346ms | ermaozi-yaml-114
+  password: 29ZZXVa34x7sC48w9FKQ54UKHiJJGTVgKFppBRgviLrVCAYVVyKZdD3obbpjCyk31V5b2G2d7xzqmaPBFdcheCVB9UQ4ZghF
+  port: 51628
+  server: 156.67.120.205
+  type: ss
+- name: 🏳 XX | 🟡347ms | v2rayfree-115
+  type: ss
+  server: 202.50.253.90
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - cipher: aes-256-gcm
-  name: 🇮🇹 IT | 🟡356ms | ermaozi-yaml-114
+  name: 🇮🇹 IT | 🟡347ms | ermaozi-yaml-116
+  password: itzvpn@321
+  port: 8388
+  server: 57.131.27.21
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇨🇭 CH | 🟡348ms | ermaozi-yaml-117
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 23.166.88.127
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇸🇪 SE | 🟡349ms | ermaozi-yaml-118
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 138.199.55.243
+  type: ss
+- name: 🇬🇧 GB | 🟡349ms | mahdibland-119
+  type: ss
+  server: 82.38.31.186
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+- name: 🇬🇧 GB | 🟡349ms | mahdibland-120
+  type: ss
+  server: 82.38.31.179
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+- name: 🇩🇪 DE | 🟡350ms | v2rayfree-121
+  type: ss
+  server: 202.50.253.54
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇦🇹 AT | 🟡350ms | ermaozi-yaml-122
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 82.110.60.9
+  type: ss
+- cipher: aes-128-gcm
+  name: 🇬🇧 GB | 🟡350ms | ermaozi-yaml-123
+  password: shadowsocks
+  port: 443
+  server: 141.98.101.178
+  type: ss
+- name: 🏳 XX | 🟡351ms | v2rayfree-124
+  type: ss
+  server: 202.50.253.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇩🇪 DE | 🟡351ms | v2rayfree-125
+  type: ss
+  server: 202.50.253.72
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇩🇪 DE | 🟡351ms | v2rayfree-126
+  type: ss
+  server: 202.50.253.99
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇬🇧 GB | 🟡352ms | mahdibland-127
+  type: ss
+  server: 141.98.101.179
+  port: 443
+  cipher: aes-128-gcm
+  password: shadowsocks
+  udp: true
+- name: 🇬🇧 GB | 🟡353ms | mahdibland-128
+  type: ss
+  server: 82.38.31.180
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇮🇹 IT | 🟡355ms | ermaozi-yaml-129
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 185.164.175.81
   type: ss
 - cipher: chacha20-ietf-poly1305
-  name: 🇳🇱 NL | 🟡356ms | ermaozi-yaml-115
-  password: k1dBOmOB4oqi7Ump37a1bQ
+  name: 🇰🇷 KR | 🟡355ms | ermaozi-yaml-130
+  password: '12242'
+  port: 10099
+  server: 115.161.136.145
+  type: ss
+- name: 🏳 XX | 🟡356ms | v2rayfree-131
+  type: ss
+  server: 202.50.253.27
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇳🇱 NL | 🟡358ms | mahdibland-132
+  type: ss
+  server: 193.29.139.147
   port: 8080
-  server: 82.38.31.207
-  type: ss
-- name: 🇪🇸 ES | 🟡358ms | mahdibland-yaml-116
-  server: 5.188.181.201
-  port: 9054
-  type: ss
-  cipher: aes-256-cfb
-  password: VcFuyXvND2yQWSFY
-- name: 🇪🇸 ES | 🟡360ms | mahdibland-117
-  type: ss
-  server: 5.188.181.201
-  port: 9014
-  cipher: aes-256-cfb
-  password: KnJGad3FqTvjqbaX
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
   udp: true
-- name: 🇪🇸 ES | 🟡360ms | mahdibland-yaml-118
-  server: 5.188.181.201
-  port: 9011
+- name: 🇬🇧 GB | 🟡359ms | mahdibland-133
   type: ss
-  cipher: aes-256-cfb
-  password: M3t2ZEQcMGRWBjRa
-- name: 🇪🇸 ES | 🟡361ms | mahdibland-yaml-119
-  server: 5.188.181.201
-  port: 9027
-  type: ss
-  cipher: aes-256-cfb
-  password: EXN3S3eQpjE7EJu8
-- cipher: aes-256-gcm
-  name: 🇨🇦 CA | 🟡363ms | ermaozi-yaml-120
-  password: zDNVedRFPQexG9v
-  port: 445
-  server: 51.222.141.125
-  type: ss
-- cipher: chacha20-ietf-poly1305
-  name: 🇳🇱 NL | 🟡363ms | ermaozi-yaml-121
-  password: 29ZZXVa34x7sC48w9FKQ54UKHiJJGTVgKFppBRgviLrVCAYVVyKZdD3obbpjCyk31V5b2G2d7xzqmaPBFdcheCVB9UQ4ZghF
-  port: 51628
-  server: 156.67.120.205
-  type: ss
-- name: 🇮🇹 IT | 🟡365ms | mahdibland-122
-  type: ss
-  server: 57.131.27.21
-  port: 8388
-  cipher: aes-256-gcm
-  password: itzvpn@321
-  udp: true
-- cipher: aes-256-gcm
-  name: 🏳 XX | 🟡368ms | ermaozi-yaml-123
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 138.199.55.243
-  type: ss
-- name: 🇺🇸 US | 🟡368ms | mahdibland-124
-  type: ss
-  server: 15.204.246.108
-  port: 8881
-  cipher: aes-256-gcm
-  password: kDWvXYZoTBcGkC4
-  udp: true
-- name: 🇺🇸 US | 🟡372ms | ermaozi-125
-  type: vless
-  server: 8cc3e3t.us12.safetunn.shop
+  server: 141.98.101.182
   port: 443
-  uuid: 45e66283-51ea-4184-8104-bef27b73b989
+  cipher: aes-128-gcm
+  password: shadowsocks
   udp: true
-  tls: true
-  servername: 8cc3e3t.us12.safetunn.shop
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: 7rABrs8l4TeQlyUefECf3FZ4nj4qoTIM8lsgKQ6UpjI
-    short-id: 0fce982486ad9e62
-  flow: xtls-rprx-vision
-  network: tcp
-- cipher: aes-256-gcm
-  name: 🇸🇬 SG | 🟡381ms | ermaozi-yaml-126
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 149.88.107.47
+- name: 🇬🇧 GB | 🟡360ms | mahdibland-134
   type: ss
-- cipher: aes-256-gcm
-  name: 🇸🇬 SG | 🟡387ms | ermaozi-yaml-127
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 149.88.107.74
-  type: ss
-- name: 🏳 XX | 🟡390ms | ermaozi-yaml-128
-  password: 409d337a-0b96-44a4-a034-ff0febbbd2a5
-  port: 443
-  server: 45.139.196.56
-  sni: edge1.oneokser.com
-  tls: false
-  type: hysteria2
-- name: 🏳 XX | 🟡392ms | ermaozi-yaml-129
-  password: 409d337a-0b96-44a4-a034-ff0febbbd2a5
-  port: 443
-  server: 45.139.196.60
-  sni: cache.oneokser.com
-  tls: false
-  type: hysteria2
-- name: 🇩🇪 DE | 🟡392ms | ermaozi-yaml-130
+  server: 82.38.31.212
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+- name: 🇩🇪 DE | 🟡372ms | ermaozi-yaml-135
   port: 49313
   server: 159.195.207.238
   tls: false
   type: vless
   uuid: 855c7aaa-e7d6-463e-971e-d36032744428
-- name: 🇸🇬 SG | 🟡394ms | mahdibland-131
+- name: 🇸🇬 SG | 🟡372ms | mahdibland-136
+  type: ss
+  server: 68.183.227.4
+  port: 8080
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+  udp: true
+- cipher: chacha20-ietf-poly1305
+  name: 🇦🇹 AT | 🟡374ms | ermaozi-yaml-137
+  password: AdawffFMHymlasRb0VOP3HFf7sTG5sJx
+  port: 8388
+  server: 152.53.1.57
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇸🇬 SG | 🟡378ms | ermaozi-yaml-138
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 149.88.106.74
+  type: ss
+- name: 🇬🇧 GB | 🟡380ms | mahdibland-139
+  type: ss
+  server: 82.38.31.210
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇸🇬 SG | 🟡381ms | ermaozi-yaml-140
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 149.88.107.47
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇯🇵 JP | 🟡383ms | ermaozi-yaml-141
+  password: 3eOFeNssde7PYYMv
+  port: 80
+  server: 84.247.155.196
+  type: ss
+- name: 🇸🇬 SG | 🟡398ms | mahdibland-142
   type: ss
   server: 149.88.106.73
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🏳 XX | 🟡406ms | ermaozi-yaml-132
-  password: 409d337a-0b96-44a4-a034-ff0febbbd2a5
-  port: 443
-  server: 45.139.196.59
-  sni: proxy.oneokser.com
-  tls: false
-  type: hysteria2
-- name: 🏳 XX | 🟡408ms | ermaozi-yaml-133
-  password: 409d337a-0b96-44a4-a034-ff0febbbd2a5
-  port: 443
-  server: 45.139.196.53
-  sni: us.oneokser.com
-  tls: false
-  type: hysteria2
-- cipher: aes-256-gcm
-  name: 🇨🇦 CA | 🟡416ms | ermaozi-yaml-134
-  password: Y6R9pAtvxxzmGC
-  port: 5601
-  server: 51.222.155.113
+- name: 🇯🇵 JP | 🟡399ms | nomorewalls-143
   type: ss
-- name: 🇻🇳 VN | 🟡420ms | ermaozi-yaml-135
-  port: 2086
-  server: 150.95.109.109
+  server: 8.216.6.223
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇬🇧 GB | 🟡415ms | ermaozi-yaml-144
+  port: 4443
+  server: 57.129.131.200
   tls: false
   type: vless
-  uuid: b83faafc-cbb7-4655-99d4-2c4c39a49d1b
-- name: 🇪🇸 ES | 🟡423ms | mahdibland-136
+  uuid: d300b913-0df9-47f9-a3eb-fec6bb879872
+- cipher: aes-256-gcm
+  name: 🇨🇭 CH | 🟡417ms | ermaozi-yaml-145
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 79.127.184.104
   type: ss
-  server: 5.188.181.201
-  port: 9037
-  cipher: aes-256-cfb
-  password: TN2YqghxeFDKZfLU
-  udp: true
-- name: 🇪🇸 ES | 🟡429ms | mahdibland-137
+- cipher: chacha20-ietf-poly1305
+  name: 🇩🇪 DE | 🟡418ms | ermaozi-yaml-146
+  password: NcAXc0UZI6yQJE1p8QmOv8
+  port: 8388
+  server: 57.129.113.16
   type: ss
-  server: 5.188.181.201
-  port: 9041
-  cipher: aes-256-cfb
-  password: U6qnYRhfyDmn8sgn
+- name: 🇺🇸 US | 🟡425ms | mahdibland-147
+  type: ss
+  server: 38.121.43.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🏳 XX | 🟡435ms | ermaozi-yaml-138
+- name: 🇨🇭 CH | 🟡426ms | mahdibland-yaml-148
+  server: 79.127.184.75
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸 US | 🟡435ms | mahdibland-149
+  type: ss
+  server: 15.204.247.244
+  port: 443
+  cipher: aes-256-gcm
+  password: pKEW8JPByTVTLtM
+  udp: true
+- name: 🏳 XX | 🟡437ms | ermaozi-yaml-150
   password: d4ca9415f0eac7897472e1e5b86d2e96
   port: 443
   server: 50.7.38.243
@@ -966,167 +1042,131 @@ proxies:
   sni: promo.betust.net
   tls: false
   type: hysteria2
-- name: 🇪🇸 ES | 🟡436ms | mahdibland-139
+- name: 🇬🇧 GB | 🟡460ms | mahdibland-151
   type: ss
-  server: 5.188.181.201
-  port: 9042
-  cipher: aes-256-cfb
-  password: S7KwUu7yBy58S3Ga
-  udp: true
-- cipher: chacha20-ietf-poly1305
-  name: 🇳🇱 NL | 🟡440ms | ermaozi-yaml-140
-  password: k1dBOmOB4oqi7Ump37a1bQ
+  server: 82.38.31.208
   port: 8080
-  server: 82.38.31.213
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇨🇦 CA | 🟡458ms | ermaozi-yaml-141
-  password: kDWvXYZoTBcGkC4
-  port: 8882
-  server: 51.222.136.236
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇫🇮 FI | 🟡460ms | ermaozi-yaml-142
-  password: DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY=
-  port: 40647
-  server: 213.176.92.148
-  type: ss
-- name: 🇹🇼 TW | 🟡478ms | ermaozi-yaml-143
-  network: tcp
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 443
-  server: zhilegelian444.bpca2026.top
-  skip-cert-verify: true
-  sni: zhilegelian444.bpca2026.top
-  type: trojan
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
   udp: true
-- name: 🇰🇷 KR | 🟡479ms | mahdibland-144
-  type: trojan
-  server: 158.247.253.243
-  port: 443
-  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
+- name: 🇬🇧 GB | 🟡467ms | mahdibland-152
+  type: ss
+  server: 82.38.31.206
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
   udp: true
-- name: 🇹🇼 TW | 🟡483ms | mfuu-yaml-145
+- name: 🇫🇷 FR | 🟡469ms | ermaozi-yaml-153
+  network: ws
+  port: 80
+  server: ov-france1.09vpn.com
+  servername: ov-france1.09vpn.com
+  tls: false
+  type: vless
+  uuid: 25f86cb1-2140-4085-abcb-c3a0ea7a4be0
+  ws-opts:
+    headers:
+      Host: ov-france1.09vpn.com
+    path: /vless/
+- name: 🇹🇼 TW | 🟡478ms | mfuu-yaml-154
   server: zhilegelian444.bpca2026.top
   port: 443
   type: trojan
   password: 订阅内容解析错误订阅内容解析错误918cca0d-641f-4160-b3d2-1e48c15d1dd0
   sni: zhilegelian444.bpca2026.top
   skip-cert-verify: true
-- name: 🇳🇱 NL | 🟡488ms | ermaozi-yaml-146
+- name: 🇰🇷 KR | 🟡479ms | mahdibland-155
+  type: trojan
+  server: 158.247.253.243
+  port: 443
+  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
+  udp: true
+- name: 🇩🇪 DE | 🟡489ms | ermaozi-yaml-156
   network: ws
   port: 80
-  server: 163.172.213.174
+  server: 57.129.41.216
   tls: false
   type: vless
-  uuid: e73df646-1f62-41bf-8c50-653497d603d0
+  uuid: 7d90f043-ed7f-40c9-ac2f-352987904958
   ws-opts:
     headers:
-      Host: SC-TheNetherlands2.09vpn.com
+      Host: ov-germany1.09vpn.com
     path: /vless/
-- alpn:
-  - h2
-  client-fingerprint: firefox
-  grpc-opts:
-    grpc-service-name: mobile.api.Event
-  name: 🇷🇸 RS | 🟡492ms | ermaozi-yaml-147
-  network: grpc
-  port: 443
-  server: 150.40.126.36
-  servername: static-7wpa.sagereef.org
-  tls: true
-  type: vless
-  uuid: 6bdb99f8-ff57-48de-bc83-f81339e95337
-- name: 🇬🇧 GB | 🟡502ms | nomorewalls-148
-  type: hysteria2
-  server: 128.254.186.82
-  port: 13337
+- cipher: aes-256-gcm
+  name: 🇸🇬 SG | 🟡494ms | ermaozi-yaml-157
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 149.88.107.74
+  type: ss
+- auth: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+  name: 🇬🇧 GB | 🟡497ms | ermaozi-yaml-158
   password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
-  sni: 127.0.0.1
+  port: 13337
+  server: 128.254.186.82
   skip-cert-verify: true
-- name: 🏳 XX | 🟡504ms | ermaozi-yaml-149
+  sni: 127.0.0.1
+  tls: false
+  type: hysteria2
+- name: 🏳 XX | 🟡510ms | ermaozi-yaml-159
+  password: dongtaiwang.com
+  port: 22000
+  server: 62.210.124.146
+  skip-cert-verify: true
+  sni: www.microsoft.com
+  tls: false
+  type: hysteria2
+- cipher: chacha20-ietf-poly1305
+  name: 🇳🇱 NL | 🟡512ms | ermaozi-yaml-160
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  port: 8080
+  server: 82.38.31.216
+  type: ss
+- name: 🏳 XX | 🟡513ms | ermaozi-yaml-161
+  network: ws
+  port: 8080
+  server: 104.16.148.244
+  tls: false
+  type: vless
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  ws-opts:
+    headers:
+      Host: free.nadun.store
+    path: /
+- name: 🏳 XX | 🟡519ms | ermaozi-yaml-162
   password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
   port: 13337
   server: 128.254.186.163
   sni: mother-earth.fyi
   tls: false
   type: hysteria2
-- name: 🏳 XX | 🟡522ms | v2rayfree-150
-  type: vless
-  server: media-pl2.starmy.store
-  port: 443
-  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
-  udp: true
-  tls: true
-  servername: pl2.nfnpx.online
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: LsesLwq7kI3X91a5oygEXLOyWQwEDSSHltrCppMWCH4
-    short-id: c47eebaddf019503
-  flow: xtls-rprx-vision
-  network: tcp
-- name: 🏳 XX | 🟡536ms | ermaozi-yaml-151
-  network: ws
-  port: 8080
-  server: 8.6.112.86
-  tls: false
-  type: vless
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  ws-opts:
-    headers:
-      Host: free.nadun.store
-    path: /
-- name: 🇹🇼 TW | 🟡537ms | ermaozi-152
-  type: vless
-  server: 154.9.247.40
-  port: 443
-  uuid: 3963f2bd-4aea-4461-b8e5-d485c76de9ce
-  udp: true
-  tls: true
-  servername: www.cloudflare.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: 5m097eI1NG5Dp1moupuIcsLaBKUJt9EQfk_nW0Qn51I
-    short-id: 67e88077ab331caa
-  flow: xtls-rprx-vision
-  network: tcp
-- name: 🇺🇸 US | 🟡539ms | ermaozi-153
-  type: vless
-  server: 104.16.148.244
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  udp: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
-- name: 🇸🇬 SG | 🟡555ms | mahdibland-154
-  type: ss
-  server: 68.183.227.4
-  port: 8080
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
-  udp: true
-- name: 🏳 XX | 🟡565ms | ermaozi-yaml-155
-  password: 04920673-035c-410d-94e4-5b1469d3fb6f
-  port: 42848
-  server: 91.211.27.231
-  skip-cert-verify: false
-  tls: false
+- name: 🇩🇪 DE | 🟡536ms | v2rayfree-163
   type: hysteria2
-- client-fingerprint: chrome
-  grpc-opts:
-    grpc-service-name: /grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/
-  name: 🇩🇪 DE | 🟡570ms | ermaozi-yaml-156
-  network: grpc
+  server: 48.102.130.17
   port: 443
-  server: 179.254.166.7
-  servername: slotsecondary.cleanfoodshop.org
-  tls: true
-  type: vless
-  uuid: a5ab68e6-705d-4df6-af68-a6968d11f0bb
-- name: 🇯🇵 JP | 🟡572ms | mahdibland-157
+  password: PEisy6m-98HcX1TWZt0yXiCS7jRZG4IzKQTXo6k1qb4
+  sni: de2.substituteme.space
+- name: 🇬🇧 GB | 🟡546ms | ermaozi-164
+  type: hysteria2
+  server: uk-tube-01.stre4m.net
+  port: 13337
+  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+  sni: 127.0.0.1
+  skip-cert-verify: true
+- name: 🇺🇸 US | 🟡546ms | mahdibland-165
+  type: ss
+  server: 15.204.246.132
+  port: 7307
+  cipher: aes-256-gcm
+  password: FoOiGlkAA9yPEGP
+  udp: true
+- name: 🇺🇸 US | 🟡560ms | mahdibland-166
+  type: ss
+  server: 193.151.160.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇯🇵 JP | 🟡574ms | mahdibland-167
   type: ss
   server: 84.247.155.196
   port: 443
@@ -1134,145 +1174,15 @@ proxies:
   password: 3eOFeNssde7PYYMv
   udp: true
 - cipher: chacha20-ietf-poly1305
-  name: 🇿🇦 ZA | 🟡590ms | ermaozi-yaml-158
-  password: aduB9HGxQHjA2SBMRjkHX6
-  port: 443
-  server: 102.37.156.224
-  type: ss
-- name: 🏳 XX | 🟡591ms | ermaozi-yaml-159
-  password: cf4bb54a-7b88-4edf-962b-8068c7ecfffa
-  port: 443
-  server: dc1.evilnet.lat
-  sni: dc1.evilnet.lat
-  tls: false
-  type: hysteria2
-- name: 🏳 XX | 🟡595ms | v2rayfree-160
-  type: vless
-  server: fin1.nfnpx.online
-  port: 443
-  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
-  udp: true
-  tls: true
-  servername: fin1.nfnpx.online
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: LsesLwq7kI3X91a5oygEXLOyWQwEDSSHltrCppMWCH4
-    short-id: c47eebaddf019503
-  flow: xtls-rprx-vision
-  network: tcp
-- name: 🇩🇪 DE | 🟡599ms | ermaozi-161
-  type: trojan
-  server: sclass-c2.catcat321.com
-  port: 20003
-  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
-  udp: true
-  sni: hk.catxstar.com
-  skip-cert-verify: true
-- client-fingerprint: firefox
-  grpc-opts:
-    grpc-service-name: 138-124-86-230-sslip-io
-  name: 🇸🇪 SE | 🟡604ms | ermaozi-yaml-162
-  network: grpc
-  port: 48115
-  server: 138.124.86.230
-  servername: 138-124-86-230.sslip.io
-  tls: true
-  type: vless
-  uuid: b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b
-- name: 🇰🇷 KR | 🟡613ms | ermaozi-yaml-163
-  network: ws
-  port: 25555
-  server: 152.69.226.63
-  tls: false
-  type: vless
-  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
-  ws-opts:
-    path: /
-- alpn:
-  - h2
-  client-fingerprint: firefox
-  grpc-opts:
-    grpc-service-name: mobile.api.Event
-  name: 🇭🇷 HR | 🟡615ms | ermaozi-yaml-164
-  network: grpc
-  port: 443
-  server: 45.95.169.31
-  servername: cloud-3ijg.sagereef.org
-  tls: true
-  type: vless
-  uuid: 6bdb99f8-ff57-48de-bc83-f81339e95337
-- auth: 41edb44c8e
-  name: 🇷🇺 RU | 🟡616ms | ermaozi-yaml-165
-  password: 41edb44c8e
-  port: 11592
-  server: 103.88.243.142
-  skip-cert-verify: true
-  sni: srv-17e124.21freedom.net
-  type: hysteria2
-- alpn:
-  - h3
-  name: 🏳 XX | 🟡626ms | ermaozi-yaml-166
-  password: ff7af332-575f-4078-b4cc-0c6945a90fa6
-  port: 443
-  server: 66.90.116.144
-  sni: app.streamru30.net
-  tls: false
-  type: hysteria2
-- name: 🇺🇸 US | 🟡646ms | mahdibland-167
-  type: ss
-  server: 15.204.233.41
-  port: 8882
-  cipher: aes-256-gcm
-  password: kDWvXYZoTBcGkC4
-  udp: true
-- alpn:
-  - h2
-  client-fingerprint: firefox
-  grpc-opts:
-    grpc-service-name: mobile.api.Event
-  name: 🏳 XX | 🟡649ms | ermaozi-yaml-168
-  network: grpc
-  port: 443
-  server: shop-2pbd.sagereef.org
-  servername: shop-2pbd.sagereef.org
-  tls: true
-  type: vless
-  uuid: 6bdb99f8-ff57-48de-bc83-f81339e95337
-- client-fingerprint: firefox
-  grpc-opts:
-    grpc-service-name: /grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/
-  name: 🇩🇪 DE | 🟡655ms | ermaozi-yaml-169
-  network: grpc
-  port: 443
-  server: 179.254.166.6
-  servername: voucherportal.cleanfoodshop.org
-  tls: true
-  type: vless
-  uuid: adbd32cd-5086-413b-bb93-66b01ac33f7c
-- name: 🇸🇬 SG | 🟡681ms | zhuhaiuk-170
-  type: vless
-  server: 163.128.99.186
-  port: 443
-  uuid: 08e8f802-15b1-4874-8ed5-724a869a359e
-  udp: true
-  tls: true
-  servername: www.apple.com
-  client-fingerprint: safari
-  reality-opts:
-    public-key: PoU5h5MDdFiwPAjLSl0CkT4IKS_-UzfiAajXTerGv00
-    short-id: 52cec7b7cc6880ad
-  flow: xtls-rprx-vision
-  network: tcp
-- cipher: chacha20-ietf-poly1305
-  name: 🇩🇪 DE | 🟡743ms | ermaozi-yaml-171
-  password: NcAXc0UZI6yQJE1p8QmOv8
-  port: 8388
-  server: 57.129.113.16
+  name: 🇿🇦 ZA | 🟡579ms | ermaozi-yaml-168
+  password: Xsy8Ox4yOV3xLlpxtjzs3X
+  port: 16233
+  server: 102.133.165.160
   type: ss
 - client-fingerprint: firefox
   grpc-opts:
     grpc-service-name: /grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/
-  name: 🇩🇪 DE | 🟡793ms | ermaozi-yaml-172
+  name: 🇩🇪 DE | 🟡580ms | ermaozi-yaml-169
   network: grpc
   port: 443
   server: 179.254.166.8
@@ -1280,13 +1190,122 @@ proxies:
   tls: true
   type: vless
   uuid: ae63fc82-33cf-4e57-abf1-431067ee54ff
+- client-fingerprint: firefox
+  grpc-opts:
+    grpc-service-name: 138-124-86-230-sslip-io
+  name: 🇸🇪 SE | 🟡582ms | ermaozi-yaml-170
+  network: grpc
+  port: 48115
+  server: 138.124.86.230
+  servername: 138-124-86-230.sslip.io
+  tls: true
+  type: vless
+  uuid: b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b
 - cipher: chacha20-ietf-poly1305
-  name: 🏳 XX | 🟡793ms | ermaozi-yaml-173
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  port: 8080
-  server: 82.38.31.181
+  name: 🇿🇦 ZA | 🟡589ms | ermaozi-yaml-171
+  password: aduB9HGxQHjA2SBMRjkHX6
+  port: 443
+  server: 102.37.156.224
   type: ss
-- name: 🇦🇪 AE | 🟠811ms | ermaozi-yaml-174
+- name: 🇸🇬 SG | 🟡589ms | mahdibland-172
+  type: vmess
+  server: 8.222.172.146
+  port: 54327
+  uuid: 8a3d03bc-9b35-43b4-d901-c8531f2bbc6d
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: ws
+  ws-opts:
+    path: /pages
+    headers:
+      Host: 8.222.172.146
+- name: 🏳 XX | 🟡611ms | ermaozi-yaml-173
+  password: 04920673-035c-410d-94e4-5b1469d3fb6f
+  port: 42848
+  server: 91.211.27.231
+  skip-cert-verify: false
+  tls: false
+  type: hysteria2
+- name: 🏳 XX | 🟡618ms | ermaozi-yaml-174
+  password: cf4bb54a-7b88-4edf-962b-8068c7ecfffa
+  port: 443
+  server: dc1.evilnet.lat
+  sni: dc1.evilnet.lat
+  tls: false
+  type: hysteria2
+- cipher: aes-256-gcm
+  name: 🇨🇦 CA | 🟡631ms | ermaozi-yaml-175
+  password: zDNVedRFPQexG9v
+  port: 445
+  server: 51.222.12.127
+  type: ss
+- name: 🇺🇸 US | 🟡687ms | mahdibland-176
+  type: ss
+  server: 15.204.246.108
+  port: 8881
+  cipher: aes-256-gcm
+  password: kDWvXYZoTBcGkC4
+  udp: true
+- name: 🇯🇵 JP | 🟡706ms | nomorewalls-177
+  type: ss
+  server: 8.209.221.90
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- auth: 41edb44c8e
+  name: 🇷🇺 RU | 🟡708ms | ermaozi-yaml-178
+  password: 41edb44c8e
+  port: 11592
+  server: 103.88.243.142
+  skip-cert-verify: true
+  sni: srv-17e124.21freedom.net
+  tls: false
+  type: hysteria2
+- name: 🇯🇵 JP | 🟡708ms | nomorewalls-179
+  type: ss
+  server: 8.209.245.25
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 JP | 🟡785ms | nomorewalls-180
+  type: ss
+  server: 8.216.14.94
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 JP | 🟡785ms | nomorewalls-181
+  type: ss
+  server: 8.216.3.160
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇦🇪 AE | 🟡800ms | ermaozi-yaml-182
+  network: ws
+  port: 22573
+  server: 84.235.244.108
+  servername: uae.unixzone.us
+  tls: false
+  type: vless
+  uuid: 39947382-3212-41c9-bc3a-589574ac8b23
+  ws-opts:
+    headers:
+      Host: uae.unixzone.us
+    path: /
+- alpn:
+  - h3
+  name: 🏳 XX | 🟠819ms | ermaozi-yaml-183
+  password: ff7af332-575f-4078-b4cc-0c6945a90fa6
+  port: 443
+  server: 66.90.116.144
+  sni: app.streamru30.net
+  tls: false
+  type: hysteria2
+- name: 🇦🇪 AE | 🟠826ms | ermaozi-yaml-184
   network: ws
   port: 14430
   server: 95.174.68.188
@@ -1298,7 +1317,40 @@ proxies:
     headers:
       Host: 95.174.68.188
     path: /vless
-- name: 🇮🇳 IN | 🟠860ms | ermaozi-yaml-175
+- name: 🇬🇧 GB | 🟠838ms | mahdibland-185
+  type: ss
+  server: 82.38.31.184
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+- name: 🇬🇧 GB | 🟠859ms | mahdibland-186
+  type: ss
+  server: 82.38.31.191
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+- name: 🇭🇰 HK | 🟠873ms | mahdibland-yaml-187
+  server: 38.207.142.92
+  port: 3443
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: woHsND8gRnonokyrw9G0NjfOvmd5IWpsEZZWKfHY2jM
+- cipher: aes-256-gcm
+  name: 🇫🇮 FI | 🟠924ms | ermaozi-yaml-188
+  password: DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY=
+  port: 40647
+  server: 213.176.92.148
+  type: ss
+- name: 🏳 XX | 🟠1149ms | ermaozi-yaml-189
+  password: BAB6yev8LDJAh6sRhyjSsAT5eXMt_bfsZ6CAM_bHTxPhLXnZRIYIGaq3RLHA9yOceCA
+  port: 25443
+  server: hy2.u-xo.ru
+  sni: hy2.u-xo.ru
+  tls: false
+  type: hysteria2
+- name: 🇮🇳 IN | 🟠1268ms | ermaozi-yaml-190
   network: ws
   port: 14430
   server: 13.140.56.100
@@ -1309,57 +1361,58 @@ proxies:
     headers:
       Host: 13.140.56.100
     path: /vless
-- name: 🏳 XX | 🟠930ms | ermaozi-yaml-176
-  password: BAB6yev8LDJAh6sRhyjSsAT5eXMt_bfsZ6CAM_bHTxPhLXnZRIYIGaq3RLHA9yOceCA
-  port: 25443
-  server: hy2.u-xo.ru
-  sni: hy2.u-xo.ru
-  tls: false
-  type: hysteria2
-- alpn:
-  - h2
-  client-fingerprint: firefox
-  grpc-opts:
-    grpc-service-name: mobile.api.Event
-  name: 🇭🇷 HR | 🟠964ms | ermaozi-yaml-177
-  network: grpc
-  port: 443
-  server: 45.95.169.35
-  servername: pages-q2dd.sagereef.org
-  tls: true
-  type: vless
-  uuid: 6bdb99f8-ff57-48de-bc83-f81339e95337
-- name: 🏳 XX | 🟠996ms | ermaozi-yaml-178
-  password: dongtaiwang.com
-  port: 22000
-  server: 62.210.124.146
-  skip-cert-verify: true
-  sni: www.microsoft.com
-  tls: false
-  type: hysteria2
-- name: 🏳 XX | 🟠1040ms | v2rayfree-179
-  type: vless
-  server: 177.3.209.36
-  port: 443
-  uuid: 31bb50c4-06cf-43f0-a599-71cc3e76dc10
-  udp: true
-  tls: true
-  servername: se3.mmgse.dynv6.net
-  client-fingerprint: chrome
-  alpn:
-  - http/1.1
-  network: ws
-  ws-opts:
-    path: /ws-direct-se3
-    headers:
-      Host: se3.mmgse.dynv6.net
-- cipher: chacha20-ietf-poly1305
-  name: 🇿🇦 ZA | 🟠1050ms | ermaozi-yaml-180
-  password: Xsy8Ox4yOV3xLlpxtjzs3X
-  port: 16233
-  server: 102.133.165.160
+- name: 🇬🇧 GB | 🟠1364ms | mahdibland-191
   type: ss
-- name: 🏳 XX | 🟠1102ms | v2rayfree-181
+  server: 82.38.31.190
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇨🇦 CA | 🟠1483ms | ermaozi-yaml-192
+  password: zDNVedRFPQexG9v
+  port: 445
+  server: 51.222.141.125
+  type: ss
+- name: 🇹🇼 TW | 🟠1488ms | ermaozi-yaml-193
+  network: tcp
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  port: 443
+  server: zhilegelian444.bpca2026.top
+  skip-cert-verify: true
+  sni: zhilegelian444.bpca2026.top
+  type: trojan
+  udp: true
+- name: 🇺🇸 US | 🔴1649ms | mahdibland-194
+  type: ss
+  server: 84.20.27.183
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇰🇷 KR | 🔴1765ms | ermaozi-yaml-195
+  network: ws
+  port: 25555
+  server: 152.69.226.63
+  tls: false
+  type: vless
+  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
+  ws-opts:
+    path: /
+- name: 🇺🇸 US | 🔴2003ms | mahdibland-196
+  type: ss
+  server: 15.204.247.206
+  port: 4444
+  cipher: aes-256-gcm
+  password: pKEW8JPByTVTLtM
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇬🇧 GB | 🔴2037ms | ermaozi-yaml-197
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 198.244.202.215
+  type: ss
+- name: 🏳 XX | 🔴2112ms | v2rayfree-198
   type: vless
   server: 196.196.148.227
   port: 443
@@ -1372,30 +1425,10 @@ proxies:
     public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
     short-id: 5d790b096b251cd7
   network: tcp
-- cipher: aes-256-gcm
-  name: 🇯🇵 JP | 🟠1165ms | ermaozi-yaml-182
-  password: '123456'
-  port: 5555
-  server: 47.245.40.193
-  type: ss
-- name: 🇯🇵 JP | 🟠1232ms | mahdibland-183
-  type: ss
-  server: 168.138.205.100
-  port: 53758
-  cipher: aes-128-gcm
-  password: Bwlqh7GcFB
-  udp: true
-- name: 🇬🇧 GB | 🟠1372ms | mahdibland-184
-  type: ss
-  server: 82.38.31.210
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
 - alpn:
   - http/1.1
   client-fingerprint: firefox
-  name: 🇳🇱 NL | 🟠1406ms | ermaozi-yaml-185
+  name: 🇳🇱 NL | 🔴2138ms | ermaozi-yaml-199
   network: ws
   port: 443
   server: 31.77.131.6
@@ -1407,162 +1440,38 @@ proxies:
     headers:
       Host: nl6.mmgse.dynv6.net
     path: /e7b3f2a1
-- cipher: aes-256-gcm
-  name: 🇨🇦 CA | 🔴1507ms | ermaozi-yaml-186
-  password: zDNVedRFPQexG9v
-  port: 445
-  server: 51.222.12.127
-  type: ss
-- cipher: 2022-blake3-chacha20-poly1305
-  name: 🇩🇪 DE | 🔴1634ms | ermaozi-yaml-187
-  password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
-  port: 443
-  server: 54.247.235.173
-  type: ss
-- name: 🏳 XX | 🔴1671ms | mahdibland-yaml-188
-  server: 172.67.167.78
-  port: 8443
-  type: vmess
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  alterId: 0
-  cipher: auto
-  tls: true
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /lMnsZUN4/
-    headers:
-      Host: v2ray1.dozapp.xyz
-- name: 🏳 XX | 🔴1672ms | mahdibland-yaml-189
-  server: 104.27.0.1
-  port: 8443
-  type: vmess
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  alterId: 0
-  cipher: auto
-  tls: true
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /lMnsZUN4/
-    headers:
-      Host: v2ray1.dozapp.xyz
-- name: 🏳 XX | 🔴1681ms | mahdibland-yaml-190
-  server: 104.21.0.1
-  port: 8443
-  type: vmess
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  alterId: 0
-  cipher: auto
-  tls: true
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /lMnsZUN4/
-    headers:
-      Host: v2ray1.dozapp.xyz
-- name: 🇬🇧 GB | 🔴1937ms | mahdibland-191
-  type: ss
-  server: 82.38.31.176
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-- name: 🇳🇱 NL | 🔴1954ms | ermaozi-192
+- name: 🇬🇧 GB | 🔴2200ms | zhuhaiuk-200
   type: vless
-  server: 196.196.148.85
+  server: 45.15.179.54
   port: 443
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
   udp: true
   tls: true
-  servername: 5d0319t.nl7.h1clayd.click
+  servername: bdc5a0t.lt4.h1clayd.click
   client-fingerprint: firefox
   reality-opts:
-    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
-    short-id: 361d0dd59c70516f
+    public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
+    short-id: 0b7a02ad3ef5b4e3
   network: tcp
-- name: 🇨🇦 CA | 🔴2285ms | mahdibland-193
-  type: ss
-  server: 51.79.85.185
-  port: 8118
-  cipher: aes-256-gcm
-  password: cdBIDV42DCwnfIN
-  udp: true
-- name: 🇩🇪 DE | 🔴2366ms | v2rayfree-194
-  type: hysteria2
-  server: 48.102.130.17
-  port: 443
-  password: PEisy6m-98HcX1TWZt0yXiCS7jRZG4IzKQTXo6k1qb4
-  sni: de2.substituteme.space
-- name: 🇬🇧 GB | 🔴2371ms | mahdibland-195
-  type: ss
-  server: 141.98.101.182
-  port: 443
-  cipher: aes-128-gcm
-  password: shadowsocks
-  udp: true
-- name: 🇬🇧 GB | 🔴2535ms | mahdibland-196
-  type: ss
-  server: 141.98.101.179
-  port: 443
-  cipher: aes-128-gcm
-  password: shadowsocks
-  udp: true
 - cipher: aes-256-gcm
-  name: 🏳 XX | 🔴2581ms | ermaozi-yaml-197
+  name: 🇺🇸 US | 🔴2433ms | ermaozi-yaml-201
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 198.244.201.129
+  server: 38.91.107.188
   type: ss
-- name: 🇬🇧 GB | 🔴2621ms | zhuhaiuk-198
+- name: 🇩🇪 DE | 🔴2957ms | ermaozi-202
   type: vless
-  server: 5d0319t.nl7.h1clayd.click
+  server: 196.196.148.187
   port: 443
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  uuid: 55bd4521-3f45-4749-9855-6f37d0140984
   udp: true
   tls: true
-  servername: 5d0319t.nl7.h1clayd.click
-  client-fingerprint: firefox
+  servername: 33999at.de22.hopnode.icu
+  client-fingerprint: chrome
   reality-opts:
-    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
-    short-id: 361d0dd59c70516f
-  network: tcp
-- name: 🇺🇸 US | 🔴2696ms | mahdibland-199
-  type: ss
-  server: 15.204.247.206
-  port: 4444
-  cipher: aes-256-gcm
-  password: pKEW8JPByTVTLtM
-  udp: true
-- name: 🇭🇰 HK | 🔴2708ms | mahdibland-200
-  type: vmess
-  server: 156.245.232.239
-  port: 35043
-  uuid: b15e481d-17e4-41a8-84c2-23d4f0514d9a
-  alterId: 0
-  cipher: auto
-  udp: true
-  network: ws
-  ws-opts:
-    path: /
-- cipher: aes-256-gcm
-  name: 🇸🇬 SG | 🔴2824ms | ermaozi-yaml-201
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 149.88.106.74
-  type: ss
-- name: 🏳 XX | 🔴2958ms | v2rayfree-202
-  type: vless
-  server: 13.141.51.162
-  port: 443
-  uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
-  udp: true
-  tls: true
-  servername: 55661dt.nl9.hopnode.icu
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: 9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY
-    short-id: e1fe01eaac657173
+    public-key: HTvcrX7gBbvxwZ_0Ok-P8fB_3tYJI_AxdnLi6qzpW2Q
+    short-id: 217d9020b82aa769
+  flow: xtls-rprx-vision
   network: tcp
 proxy-groups:
 - name: 🚀 节点选择
@@ -1570,798 +1479,770 @@ proxy-groups:
   proxies:
   - ♻️ 自动选择
   - DIRECT
-  - 🇺🇸 US
   - 🇬🇧 GB
-  - 🏳 XX
-  - 🇳🇱 NL
-  - 🇩🇪 DE
-  - 🇪🇸 ES
+  - 🇺🇸 US
   - 🇯🇵 JP
-  - 🇨🇦 CA
-  - 🇸🇬 SG
+  - 🇳🇱 NL
+  - 🏳 XX
+  - 🇩🇪 DE
   - 🇫🇷 FR
-  - 🇹🇼 TW
+  - 🇸🇬 SG
+  - 🇨🇦 CA
   - 🇨🇭 CH
-  - 🇭🇰 HK
-  - 🇭🇷 HR
-  - 🇮🇹 IT
   - 🇰🇷 KR
-  - 🇿🇦 ZA
   - 🇦🇪 AE
   - 🇦🇹 AT
-  - 🇫🇮 FI
-  - 🇮🇳 IN
-  - 🇷🇸 RS
-  - 🇷🇺 RU
+  - 🇮🇹 IT
   - 🇸🇪 SE
-  - 🇻🇳 VN
-  - 🇺🇸 US | 🟢52ms | ermaozi-yaml-001
-  - 🇺🇸 US | 🟢53ms | ermaozi-yaml-002
-  - 🇺🇸 US | 🟢69ms | mahdibland-003
-  - 🇺🇸 US | 🟢82ms | ermaozi-004
-  - 🇺🇸 US | 🟢90ms | mahdibland-005
-  - 🇺🇸 US | 🟢91ms | mahdibland-006
+  - 🇹🇼 TW
+  - 🇿🇦 ZA
+  - 🇫🇮 FI
+  - 🇭🇰 HK
+  - 🇮🇳 IN
+  - 🇷🇺 RU
+  - 🇺🇸 US | 🟢53ms | ermaozi-yaml-001
+  - 🇺🇸 US | 🟢67ms | mahdibland-002
+  - 🇺🇸 US | 🟢90ms | mahdibland-003
+  - 🇺🇸 US | 🟢90ms | mahdibland-004
+  - 🇺🇸 US | 🟢92ms | mahdibland-005
+  - 🇺🇸 US | 🟢94ms | ermaozi-yaml-006
   - 🇺🇸 US | 🟢94ms | mahdibland-007
-  - 🇺🇸 US | 🟢95ms | mahdibland-008
-  - 🇺🇸 US | 🟢113ms | ermaozi-yaml-009
+  - 🇺🇸 US | 🟢114ms | ermaozi-yaml-008
+  - 🇺🇸 US | 🟢116ms | mahdibland-009
   - 🇺🇸 US | 🟢122ms | mahdibland-010
   - 🇺🇸 US | 🟢124ms | mahdibland-011
   - 🇺🇸 US | 🟢125ms | mahdibland-012
-  - 🇺🇸 US | 🟢125ms | mahdibland-013
-  - 🇺🇸 US | 🟢125ms | mahdibland-014
-  - 🇺🇸 US | 🟢127ms | mahdibland-015
-  - 🏳 XX | 🟢137ms | ermaozi-yaml-016
-  - 🇺🇸 US | 🟢138ms | mahdibland-017
-  - 🇺🇸 US | 🟢140ms | mahdibland-018
-  - 🇺🇸 US | 🟢140ms | mahdibland-019
-  - 🇺🇸 US | 🟢142ms | mahdibland-020
-  - 🇺🇸 US | 🟢145ms | mahdibland-021
-  - 🇺🇸 US | 🟢145ms | mahdibland-022
-  - 🇺🇸 US | 🟢146ms | mahdibland-023
-  - 🇨🇦 CA | 🟢147ms | mahdibland-024
-  - 🇺🇸 US | 🟢155ms | mahdibland-025
-  - 🇺🇸 US | 🟢156ms | mahdibland-026
-  - 🇺🇸 US | 🟢157ms | mahdibland-027
-  - 🇺🇸 US | 🟢157ms | mahdibland-028
-  - 🇺🇸 US | 🟢160ms | mahdibland-029
-  - 🇺🇸 US | 🟢164ms | mahdibland-030
-  - 🇺🇸 US | 🟢166ms | mahdibland-031
-  - 🇺🇸 US | 🟢167ms | mahdibland-032
-  - 🇺🇸 US | 🟢168ms | mahdibland-033
-  - 🇺🇸 US | 🟢172ms | ermaozi-yaml-034
-  - 🇯🇵 JP | 🟢232ms | mahdibland-035
-  - 🇯🇵 JP | 🟢241ms | ermaozi-yaml-036
-  - 🇯🇵 JP | 🟢263ms | mfuu-yaml-037
-  - 🇯🇵 JP | 🟢276ms | ermaozi-yaml-038
-  - 🇳🇱 NL | 🟢283ms | mahdibland-039
-  - 🇬🇧 GB | 🟢289ms | ermaozi-yaml-040
-  - 🇬🇧 GB | 🟢295ms | ermaozi-yaml-041
-  - 🇭🇰 HK | 🟢295ms | ermaozi-yaml-042
-  - 🇬🇧 GB | 🟢298ms | ermaozi-yaml-043
-  - 🏳 XX | 🟡303ms | ermaozi-yaml-044
-  - 🇺🇸 US | 🟡303ms | mahdibland-045
-  - 🏳 XX | 🟡305ms | ermaozi-yaml-046
-  - 🇺🇸 US | 🟡305ms | mahdibland-047
-  - 🇳🇱 NL | 🟡309ms | ermaozi-yaml-048
-  - 🇳🇱 NL | 🟡312ms | mahdibland-049
-  - 🇳🇱 NL | 🟡312ms | mahdibland-050
-  - 🇬🇧 GB | 🟡312ms | mahdibland-051
-  - 🇳🇱 NL | 🟡313ms | mahdibland-052
-  - 🇬🇧 GB | 🟡313ms | mahdibland-053
-  - 🇳🇱 NL | 🟡314ms | ermaozi-yaml-054
-  - 🇳🇱 NL | 🟡321ms | mahdibland-055
-  - 🇬🇧 GB | 🟡322ms | mahdibland-056
-  - 🇬🇧 GB | 🟡322ms | mahdibland-057
-  - 🇬🇧 GB | 🟡322ms | mahdibland-058
-  - 🇺🇸 US | 🟡323ms | ermaozi-yaml-059
-  - 🇬🇧 GB | 🟡323ms | mahdibland-060
-  - 🇬🇧 GB | 🟡323ms | mahdibland-061
-  - 🇬🇧 GB | 🟡323ms | mahdibland-062
-  - 🇬🇧 GB | 🟡324ms | mahdibland-063
-  - 🇬🇧 GB | 🟡324ms | mahdibland-064
-  - 🇬🇧 GB | 🟡325ms | mahdibland-065
-  - 🇬🇧 GB | 🟡325ms | mahdibland-066
-  - 🇬🇧 GB | 🟡326ms | mahdibland-067
-  - 🇳🇱 NL | 🟡327ms | ermaozi-yaml-068
-  - 🇬🇧 GB | 🟡327ms | mahdibland-069
-  - 🇬🇧 GB | 🟡327ms | mahdibland-070
-  - 🇬🇧 GB | 🟡328ms | mahdibland-071
-  - 🇫🇷 FR | 🟡329ms | ermaozi-yaml-072
-  - 🇳🇱 NL | 🟡329ms | ermaozi-yaml-073
-  - 🇬🇧 GB | 🟡329ms | mahdibland-074
-  - 🏳 XX | 🟡330ms | ermaozi-yaml-075
-  - 🇳🇱 NL | 🟡331ms | nomorewalls-076
-  - 🇬🇧 GB | 🟡335ms | mahdibland-077
-  - 🇳🇱 NL | 🟡336ms | ermaozi-yaml-078
-  - 🇫🇷 FR | 🟡337ms | ermaozi-yaml-079
-  - 🇳🇱 NL | 🟡337ms | ermaozi-yaml-080
-  - 🇳🇱 NL | 🟡337ms | ermaozi-yaml-081
-  - 🇬🇧 GB | 🟡338ms | mahdibland-082
-  - 🇫🇷 FR | 🟡339ms | ermaozi-yaml-083
-  - 🇫🇷 FR | 🟡339ms | ermaozi-yaml-084
-  - 🇬🇧 GB | 🟡339ms | mahdibland-085
-  - 🇬🇧 GB | 🟡339ms | mahdibland-086
-  - 🇫🇷 FR | 🟡340ms | ermaozi-yaml-087
-  - 🇬🇧 GB | 🟡340ms | mahdibland-088
-  - 🏳 XX | 🟡341ms | v2rayfree-089
-  - 🇩🇪 DE | 🟡341ms | v2rayfree-090
-  - 🇪🇸 ES | 🟡341ms | ermaozi-yaml-091
-  - 🇬🇧 GB | 🟡341ms | mahdibland-092
-  - 🇳🇱 NL | 🟡342ms | ermaozi-yaml-093
-  - 🇳🇱 NL | 🟡342ms | ermaozi-yaml-094
-  - 🇬🇧 GB | 🟡342ms | mahdibland-095
-  - 🇬🇧 GB | 🟡342ms | mahdibland-096
-  - 🏳 XX | 🟡344ms | v2rayfree-097
-  - 🇩🇪 DE | 🟡344ms | v2rayfree-098
-  - 🏳 XX | 🟡344ms | ermaozi-yaml-099
-  - 🏳 XX | 🟡345ms | v2rayfree-100
-  - 🇨🇭 CH | 🟡345ms | ermaozi-yaml-101
-  - 🇯🇵 JP | 🟡346ms | mahdibland-102
-  - 🇬🇧 GB | 🟡347ms | mahdibland-103
-  - 🇩🇪 DE | 🟡349ms | v2rayfree-104
-  - 🇦🇹 AT | 🟡349ms | ermaozi-yaml-105
-  - 🇨🇭 CH | 🟡349ms | ermaozi-yaml-106
-  - 🇩🇪 DE | 🟡350ms | v2rayfree-107
-  - 🏳 XX | 🟡351ms | v2rayfree-108
-  - 🏳 XX | 🟡352ms | v2rayfree-109
-  - 🏳 XX | 🟡353ms | ermaozi-yaml-110
-  - 🇬🇧 GB | 🟡353ms | ermaozi-yaml-111
-  - 🇬🇧 GB | 🟡353ms | ermaozi-yaml-112
-  - 🇩🇪 DE | 🟡355ms | v2rayfree-113
-  - 🇮🇹 IT | 🟡356ms | ermaozi-yaml-114
-  - 🇳🇱 NL | 🟡356ms | ermaozi-yaml-115
-  - 🇪🇸 ES | 🟡358ms | mahdibland-yaml-116
-  - 🇪🇸 ES | 🟡360ms | mahdibland-117
-  - 🇪🇸 ES | 🟡360ms | mahdibland-yaml-118
-  - 🇪🇸 ES | 🟡361ms | mahdibland-yaml-119
-  - 🇨🇦 CA | 🟡363ms | ermaozi-yaml-120
-  - 🇳🇱 NL | 🟡363ms | ermaozi-yaml-121
-  - 🇮🇹 IT | 🟡365ms | mahdibland-122
-  - 🏳 XX | 🟡368ms | ermaozi-yaml-123
-  - 🇺🇸 US | 🟡368ms | mahdibland-124
-  - 🇺🇸 US | 🟡372ms | ermaozi-125
-  - 🇸🇬 SG | 🟡381ms | ermaozi-yaml-126
-  - 🇸🇬 SG | 🟡387ms | ermaozi-yaml-127
-  - 🏳 XX | 🟡390ms | ermaozi-yaml-128
-  - 🏳 XX | 🟡392ms | ermaozi-yaml-129
-  - 🇩🇪 DE | 🟡392ms | ermaozi-yaml-130
-  - 🇸🇬 SG | 🟡394ms | mahdibland-131
-  - 🏳 XX | 🟡406ms | ermaozi-yaml-132
-  - 🏳 XX | 🟡408ms | ermaozi-yaml-133
-  - 🇨🇦 CA | 🟡416ms | ermaozi-yaml-134
-  - 🇻🇳 VN | 🟡420ms | ermaozi-yaml-135
-  - 🇪🇸 ES | 🟡423ms | mahdibland-136
-  - 🇪🇸 ES | 🟡429ms | mahdibland-137
-  - 🏳 XX | 🟡435ms | ermaozi-yaml-138
-  - 🇪🇸 ES | 🟡436ms | mahdibland-139
-  - 🇳🇱 NL | 🟡440ms | ermaozi-yaml-140
-  - 🇨🇦 CA | 🟡458ms | ermaozi-yaml-141
-  - 🇫🇮 FI | 🟡460ms | ermaozi-yaml-142
-  - 🇹🇼 TW | 🟡478ms | ermaozi-yaml-143
-  - 🇰🇷 KR | 🟡479ms | mahdibland-144
-  - 🇹🇼 TW | 🟡483ms | mfuu-yaml-145
-  - 🇳🇱 NL | 🟡488ms | ermaozi-yaml-146
-  - 🇷🇸 RS | 🟡492ms | ermaozi-yaml-147
-  - 🇬🇧 GB | 🟡502ms | nomorewalls-148
-  - 🏳 XX | 🟡504ms | ermaozi-yaml-149
-  - 🏳 XX | 🟡522ms | v2rayfree-150
-  - 🏳 XX | 🟡536ms | ermaozi-yaml-151
-  - 🇹🇼 TW | 🟡537ms | ermaozi-152
-  - 🇺🇸 US | 🟡539ms | ermaozi-153
-  - 🇸🇬 SG | 🟡555ms | mahdibland-154
-  - 🏳 XX | 🟡565ms | ermaozi-yaml-155
-  - 🇩🇪 DE | 🟡570ms | ermaozi-yaml-156
-  - 🇯🇵 JP | 🟡572ms | mahdibland-157
-  - 🇿🇦 ZA | 🟡590ms | ermaozi-yaml-158
-  - 🏳 XX | 🟡591ms | ermaozi-yaml-159
-  - 🏳 XX | 🟡595ms | v2rayfree-160
-  - 🇩🇪 DE | 🟡599ms | ermaozi-161
-  - 🇸🇪 SE | 🟡604ms | ermaozi-yaml-162
-  - 🇰🇷 KR | 🟡613ms | ermaozi-yaml-163
-  - 🇭🇷 HR | 🟡615ms | ermaozi-yaml-164
-  - 🇷🇺 RU | 🟡616ms | ermaozi-yaml-165
-  - 🏳 XX | 🟡626ms | ermaozi-yaml-166
-  - 🇺🇸 US | 🟡646ms | mahdibland-167
-  - 🏳 XX | 🟡649ms | ermaozi-yaml-168
-  - 🇩🇪 DE | 🟡655ms | ermaozi-yaml-169
-  - 🇸🇬 SG | 🟡681ms | zhuhaiuk-170
-  - 🇩🇪 DE | 🟡743ms | ermaozi-yaml-171
-  - 🇩🇪 DE | 🟡793ms | ermaozi-yaml-172
-  - 🏳 XX | 🟡793ms | ermaozi-yaml-173
-  - 🇦🇪 AE | 🟠811ms | ermaozi-yaml-174
-  - 🇮🇳 IN | 🟠860ms | ermaozi-yaml-175
-  - 🏳 XX | 🟠930ms | ermaozi-yaml-176
-  - 🇭🇷 HR | 🟠964ms | ermaozi-yaml-177
-  - 🏳 XX | 🟠996ms | ermaozi-yaml-178
-  - 🏳 XX | 🟠1040ms | v2rayfree-179
-  - 🇿🇦 ZA | 🟠1050ms | ermaozi-yaml-180
-  - 🏳 XX | 🟠1102ms | v2rayfree-181
-  - 🇯🇵 JP | 🟠1165ms | ermaozi-yaml-182
-  - 🇯🇵 JP | 🟠1232ms | mahdibland-183
-  - 🇬🇧 GB | 🟠1372ms | mahdibland-184
-  - 🇳🇱 NL | 🟠1406ms | ermaozi-yaml-185
-  - 🇨🇦 CA | 🔴1507ms | ermaozi-yaml-186
-  - 🇩🇪 DE | 🔴1634ms | ermaozi-yaml-187
-  - 🏳 XX | 🔴1671ms | mahdibland-yaml-188
-  - 🏳 XX | 🔴1672ms | mahdibland-yaml-189
-  - 🏳 XX | 🔴1681ms | mahdibland-yaml-190
-  - 🇬🇧 GB | 🔴1937ms | mahdibland-191
-  - 🇳🇱 NL | 🔴1954ms | ermaozi-192
-  - 🇨🇦 CA | 🔴2285ms | mahdibland-193
-  - 🇩🇪 DE | 🔴2366ms | v2rayfree-194
-  - 🇬🇧 GB | 🔴2371ms | mahdibland-195
-  - 🇬🇧 GB | 🔴2535ms | mahdibland-196
-  - 🏳 XX | 🔴2581ms | ermaozi-yaml-197
-  - 🇬🇧 GB | 🔴2621ms | zhuhaiuk-198
-  - 🇺🇸 US | 🔴2696ms | mahdibland-199
-  - 🇭🇰 HK | 🔴2708ms | mahdibland-200
-  - 🇸🇬 SG | 🔴2824ms | ermaozi-yaml-201
-  - 🏳 XX | 🔴2958ms | v2rayfree-202
+  - 🇺🇸 US | 🟢138ms | ermaozi-yaml-013
+  - 🇺🇸 US | 🟢139ms | mahdibland-014
+  - 🇺🇸 US | 🟢141ms | mahdibland-015
+  - 🇺🇸 US | 🟢142ms | mahdibland-016
+  - 🇺🇸 US | 🟢143ms | mahdibland-017
+  - 🇨🇦 CA | 🟢150ms | mahdibland-018
+  - 🇺🇸 US | 🟢151ms | mahdibland-019
+  - 🇺🇸 US | 🟢152ms | mahdibland-020
+  - 🇺🇸 US | 🟢152ms | mahdibland-021
+  - 🇺🇸 US | 🟢155ms | mahdibland-022
+  - 🇨🇦 CA | 🟢156ms | ermaozi-yaml-023
+  - 🇺🇸 US | 🟢156ms | mahdibland-024
+  - 🇺🇸 US | 🟢159ms | mahdibland-025
+  - 🇺🇸 US | 🟢159ms | mahdibland-026
+  - 🇺🇸 US | 🟢162ms | mahdibland-027
+  - 🇺🇸 US | 🟢164ms | mahdibland-028
+  - 🇺🇸 US | 🟢167ms | mahdibland-029
+  - 🇺🇸 US | 🟢177ms | ermaozi-yaml-030
+  - 🇺🇸 US | 🟢210ms | mahdibland-031
+  - 🇺🇸 US | 🟢213ms | ermaozi-yaml-032
+  - 🇯🇵 JP | 🟢226ms | mahdibland-033
+  - 🇯🇵 JP | 🟢233ms | nomorewalls-034
+  - 🇯🇵 JP | 🟢234ms | nomorewalls-035
+  - 🇯🇵 JP | 🟢235ms | nomorewalls-036
+  - 🇯🇵 JP | 🟢238ms | ermaozi-yaml-037
+  - 🇯🇵 JP | 🟢238ms | nomorewalls-038
+  - 🇯🇵 JP | 🟢239ms | nomorewalls-039
+  - 🇯🇵 JP | 🟢242ms | nomorewalls-040
+  - 🇯🇵 JP | 🟢242ms | nomorewalls-041
+  - 🇯🇵 JP | 🟢245ms | nomorewalls-042
+  - 🇯🇵 JP | 🟢258ms | mfuu-yaml-043
+  - 🇯🇵 JP | 🟢259ms | mahdibland-044
+  - 🇯🇵 JP | 🟢260ms | nomorewalls-045
+  - 🇯🇵 JP | 🟢263ms | nomorewalls-046
+  - 🇯🇵 JP | 🟢266ms | nomorewalls-047
+  - 🇯🇵 JP | 🟢267ms | nomorewalls-048
+  - 🇯🇵 JP | 🟢267ms | nomorewalls-049
+  - 🇯🇵 JP | 🟢269ms | nomorewalls-050
+  - 🇯🇵 JP | 🟢269ms | nomorewalls-051
+  - 🇯🇵 JP | 🟢271ms | nomorewalls-052
+  - 🇯🇵 JP | 🟢271ms | nomorewalls-053
+  - 🇯🇵 JP | 🟢271ms | nomorewalls-054
+  - 🇯🇵 JP | 🟢272ms | nomorewalls-055
+  - 🇯🇵 JP | 🟢272ms | nomorewalls-056
+  - 🇳🇱 NL | 🟢277ms | mahdibland-057
+  - 🇳🇱 NL | 🟢281ms | mahdibland-yaml-058
+  - 🇬🇧 GB | 🟢288ms | ermaozi-yaml-059
+  - 🇬🇧 GB | 🟢289ms | mahdibland-yaml-060
+  - 🇺🇸 US | 🟢296ms | ermaozi-061
+  - 🇬🇧 GB | 🟢297ms | ermaozi-yaml-062
+  - 🇳🇱 NL | 🟢298ms | mahdibland-063
+  - 🇩🇪 DE | 🟢299ms | mahdibland-yaml-064
+  - 🇬🇧 GB | 🟡303ms | ermaozi-yaml-065
+  - 🇳🇱 NL | 🟡304ms | ermaozi-yaml-066
+  - 🇳🇱 NL | 🟡306ms | ermaozi-yaml-067
+  - 🇬🇧 GB | 🟡309ms | ermaozi-yaml-068
+  - 🇳🇱 NL | 🟡310ms | mahdibland-069
+  - 🇬🇧 GB | 🟡312ms | mahdibland-070
+  - 🇩🇪 DE | 🟡313ms | mahdibland-yaml-071
+  - 🇳🇱 NL | 🟡317ms | ermaozi-yaml-072
+  - 🇳🇱 NL | 🟡321ms | ermaozi-yaml-073
+  - 🇬🇧 GB | 🟡321ms | mahdibland-074
+  - 🇳🇱 NL | 🟡322ms | ermaozi-yaml-075
+  - 🇬🇧 GB | 🟡322ms | mahdibland-076
+  - 🇬🇧 GB | 🟡323ms | mahdibland-077
+  - 🇬🇧 GB | 🟡323ms | mahdibland-078
+  - 🇬🇧 GB | 🟡323ms | mahdibland-079
+  - 🇬🇧 GB | 🟡324ms | mahdibland-080
+  - 🇳🇱 NL | 🟡325ms | ermaozi-yaml-081
+  - 🇳🇱 NL | 🟡326ms | ermaozi-yaml-082
+  - 🇳🇱 NL | 🟡326ms | ermaozi-yaml-083
+  - 🇳🇱 NL | 🟡326ms | ermaozi-yaml-084
+  - 🇬🇧 GB | 🟡326ms | mahdibland-085
+  - 🇬🇧 GB | 🟡326ms | mahdibland-086
+  - 🇬🇧 GB | 🟡327ms | mahdibland-yaml-087
+  - 🇫🇷 FR | 🟡328ms | ermaozi-yaml-088
+  - 🇬🇧 GB | 🟡328ms | mahdibland-089
+  - 🇳🇱 NL | 🟡329ms | ermaozi-yaml-090
+  - 🇬🇧 GB | 🟡329ms | mahdibland-091
+  - 🇺🇸 US | 🟡330ms | ermaozi-yaml-092
+  - 🇬🇧 GB | 🟡330ms | mahdibland-093
+  - 🇬🇧 GB | 🟡331ms | mahdibland-094
+  - 🇫🇷 FR | 🟡333ms | ermaozi-yaml-095
+  - 🇫🇷 FR | 🟡334ms | ermaozi-yaml-096
+  - 🇬🇧 GB | 🟡334ms | mahdibland-097
+  - 🇫🇷 FR | 🟡335ms | ermaozi-yaml-098
+  - 🇳🇱 NL | 🟡337ms | ermaozi-yaml-099
+  - 🇬🇧 GB | 🟡338ms | mahdibland-100
+  - 🇬🇧 GB | 🟡338ms | mahdibland-101
+  - 🇬🇧 GB | 🟡338ms | mahdibland-102
+  - 🇫🇷 FR | 🟡339ms | ermaozi-yaml-103
+  - 🇬🇧 GB | 🟡339ms | mahdibland-104
+  - 🇳🇱 NL | 🟡340ms | ermaozi-yaml-105
+  - 🇬🇧 GB | 🟡340ms | mahdibland-106
+  - 🇫🇷 FR | 🟡341ms | ermaozi-yaml-107
+  - 🏳 XX | 🟡342ms | v2rayfree-108
+  - 🇩🇪 DE | 🟡343ms | v2rayfree-109
+  - 🏳 XX | 🟡345ms | v2rayfree-110
+  - 🇩🇪 DE | 🟡345ms | v2rayfree-111
+  - 🇬🇧 GB | 🟡345ms | mahdibland-112
+  - 🇬🇧 GB | 🟡346ms | ermaozi-yaml-113
+  - 🇳🇱 NL | 🟡346ms | ermaozi-yaml-114
+  - 🏳 XX | 🟡347ms | v2rayfree-115
+  - 🇮🇹 IT | 🟡347ms | ermaozi-yaml-116
+  - 🇨🇭 CH | 🟡348ms | ermaozi-yaml-117
+  - 🇸🇪 SE | 🟡349ms | ermaozi-yaml-118
+  - 🇬🇧 GB | 🟡349ms | mahdibland-119
+  - 🇬🇧 GB | 🟡349ms | mahdibland-120
+  - 🇩🇪 DE | 🟡350ms | v2rayfree-121
+  - 🇦🇹 AT | 🟡350ms | ermaozi-yaml-122
+  - 🇬🇧 GB | 🟡350ms | ermaozi-yaml-123
+  - 🏳 XX | 🟡351ms | v2rayfree-124
+  - 🇩🇪 DE | 🟡351ms | v2rayfree-125
+  - 🇩🇪 DE | 🟡351ms | v2rayfree-126
+  - 🇬🇧 GB | 🟡352ms | mahdibland-127
+  - 🇬🇧 GB | 🟡353ms | mahdibland-128
+  - 🇮🇹 IT | 🟡355ms | ermaozi-yaml-129
+  - 🇰🇷 KR | 🟡355ms | ermaozi-yaml-130
+  - 🏳 XX | 🟡356ms | v2rayfree-131
+  - 🇳🇱 NL | 🟡358ms | mahdibland-132
+  - 🇬🇧 GB | 🟡359ms | mahdibland-133
+  - 🇬🇧 GB | 🟡360ms | mahdibland-134
+  - 🇩🇪 DE | 🟡372ms | ermaozi-yaml-135
+  - 🇸🇬 SG | 🟡372ms | mahdibland-136
+  - 🇦🇹 AT | 🟡374ms | ermaozi-yaml-137
+  - 🇸🇬 SG | 🟡378ms | ermaozi-yaml-138
+  - 🇬🇧 GB | 🟡380ms | mahdibland-139
+  - 🇸🇬 SG | 🟡381ms | ermaozi-yaml-140
+  - 🇯🇵 JP | 🟡383ms | ermaozi-yaml-141
+  - 🇸🇬 SG | 🟡398ms | mahdibland-142
+  - 🇯🇵 JP | 🟡399ms | nomorewalls-143
+  - 🇬🇧 GB | 🟡415ms | ermaozi-yaml-144
+  - 🇨🇭 CH | 🟡417ms | ermaozi-yaml-145
+  - 🇩🇪 DE | 🟡418ms | ermaozi-yaml-146
+  - 🇺🇸 US | 🟡425ms | mahdibland-147
+  - 🇨🇭 CH | 🟡426ms | mahdibland-yaml-148
+  - 🇺🇸 US | 🟡435ms | mahdibland-149
+  - 🏳 XX | 🟡437ms | ermaozi-yaml-150
+  - 🇬🇧 GB | 🟡460ms | mahdibland-151
+  - 🇬🇧 GB | 🟡467ms | mahdibland-152
+  - 🇫🇷 FR | 🟡469ms | ermaozi-yaml-153
+  - 🇹🇼 TW | 🟡478ms | mfuu-yaml-154
+  - 🇰🇷 KR | 🟡479ms | mahdibland-155
+  - 🇩🇪 DE | 🟡489ms | ermaozi-yaml-156
+  - 🇸🇬 SG | 🟡494ms | ermaozi-yaml-157
+  - 🇬🇧 GB | 🟡497ms | ermaozi-yaml-158
+  - 🏳 XX | 🟡510ms | ermaozi-yaml-159
+  - 🇳🇱 NL | 🟡512ms | ermaozi-yaml-160
+  - 🏳 XX | 🟡513ms | ermaozi-yaml-161
+  - 🏳 XX | 🟡519ms | ermaozi-yaml-162
+  - 🇩🇪 DE | 🟡536ms | v2rayfree-163
+  - 🇬🇧 GB | 🟡546ms | ermaozi-164
+  - 🇺🇸 US | 🟡546ms | mahdibland-165
+  - 🇺🇸 US | 🟡560ms | mahdibland-166
+  - 🇯🇵 JP | 🟡574ms | mahdibland-167
+  - 🇿🇦 ZA | 🟡579ms | ermaozi-yaml-168
+  - 🇩🇪 DE | 🟡580ms | ermaozi-yaml-169
+  - 🇸🇪 SE | 🟡582ms | ermaozi-yaml-170
+  - 🇿🇦 ZA | 🟡589ms | ermaozi-yaml-171
+  - 🇸🇬 SG | 🟡589ms | mahdibland-172
+  - 🏳 XX | 🟡611ms | ermaozi-yaml-173
+  - 🏳 XX | 🟡618ms | ermaozi-yaml-174
+  - 🇨🇦 CA | 🟡631ms | ermaozi-yaml-175
+  - 🇺🇸 US | 🟡687ms | mahdibland-176
+  - 🇯🇵 JP | 🟡706ms | nomorewalls-177
+  - 🇷🇺 RU | 🟡708ms | ermaozi-yaml-178
+  - 🇯🇵 JP | 🟡708ms | nomorewalls-179
+  - 🇯🇵 JP | 🟡785ms | nomorewalls-180
+  - 🇯🇵 JP | 🟡785ms | nomorewalls-181
+  - 🇦🇪 AE | 🟡800ms | ermaozi-yaml-182
+  - 🏳 XX | 🟠819ms | ermaozi-yaml-183
+  - 🇦🇪 AE | 🟠826ms | ermaozi-yaml-184
+  - 🇬🇧 GB | 🟠838ms | mahdibland-185
+  - 🇬🇧 GB | 🟠859ms | mahdibland-186
+  - 🇭🇰 HK | 🟠873ms | mahdibland-yaml-187
+  - 🇫🇮 FI | 🟠924ms | ermaozi-yaml-188
+  - 🏳 XX | 🟠1149ms | ermaozi-yaml-189
+  - 🇮🇳 IN | 🟠1268ms | ermaozi-yaml-190
+  - 🇬🇧 GB | 🟠1364ms | mahdibland-191
+  - 🇨🇦 CA | 🟠1483ms | ermaozi-yaml-192
+  - 🇹🇼 TW | 🟠1488ms | ermaozi-yaml-193
+  - 🇺🇸 US | 🔴1649ms | mahdibland-194
+  - 🇰🇷 KR | 🔴1765ms | ermaozi-yaml-195
+  - 🇺🇸 US | 🔴2003ms | mahdibland-196
+  - 🇬🇧 GB | 🔴2037ms | ermaozi-yaml-197
+  - 🏳 XX | 🔴2112ms | v2rayfree-198
+  - 🇳🇱 NL | 🔴2138ms | ermaozi-yaml-199
+  - 🇬🇧 GB | 🔴2200ms | zhuhaiuk-200
+  - 🇺🇸 US | 🔴2433ms | ermaozi-yaml-201
+  - 🇩🇪 DE | 🔴2957ms | ermaozi-202
 - name: ♻️ 自动选择
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
   proxies:
-  - 🇺🇸 US | 🟢52ms | ermaozi-yaml-001
-  - 🇺🇸 US | 🟢53ms | ermaozi-yaml-002
-  - 🇺🇸 US | 🟢69ms | mahdibland-003
-  - 🇺🇸 US | 🟢82ms | ermaozi-004
-  - 🇺🇸 US | 🟢90ms | mahdibland-005
-  - 🇺🇸 US | 🟢91ms | mahdibland-006
+  - 🇺🇸 US | 🟢53ms | ermaozi-yaml-001
+  - 🇺🇸 US | 🟢67ms | mahdibland-002
+  - 🇺🇸 US | 🟢90ms | mahdibland-003
+  - 🇺🇸 US | 🟢90ms | mahdibland-004
+  - 🇺🇸 US | 🟢92ms | mahdibland-005
+  - 🇺🇸 US | 🟢94ms | ermaozi-yaml-006
   - 🇺🇸 US | 🟢94ms | mahdibland-007
-  - 🇺🇸 US | 🟢95ms | mahdibland-008
-  - 🇺🇸 US | 🟢113ms | ermaozi-yaml-009
+  - 🇺🇸 US | 🟢114ms | ermaozi-yaml-008
+  - 🇺🇸 US | 🟢116ms | mahdibland-009
   - 🇺🇸 US | 🟢122ms | mahdibland-010
   - 🇺🇸 US | 🟢124ms | mahdibland-011
   - 🇺🇸 US | 🟢125ms | mahdibland-012
-  - 🇺🇸 US | 🟢125ms | mahdibland-013
-  - 🇺🇸 US | 🟢125ms | mahdibland-014
-  - 🇺🇸 US | 🟢127ms | mahdibland-015
-  - 🏳 XX | 🟢137ms | ermaozi-yaml-016
-  - 🇺🇸 US | 🟢138ms | mahdibland-017
-  - 🇺🇸 US | 🟢140ms | mahdibland-018
-  - 🇺🇸 US | 🟢140ms | mahdibland-019
-  - 🇺🇸 US | 🟢142ms | mahdibland-020
-  - 🇺🇸 US | 🟢145ms | mahdibland-021
-  - 🇺🇸 US | 🟢145ms | mahdibland-022
-  - 🇺🇸 US | 🟢146ms | mahdibland-023
-  - 🇨🇦 CA | 🟢147ms | mahdibland-024
-  - 🇺🇸 US | 🟢155ms | mahdibland-025
-  - 🇺🇸 US | 🟢156ms | mahdibland-026
-  - 🇺🇸 US | 🟢157ms | mahdibland-027
-  - 🇺🇸 US | 🟢157ms | mahdibland-028
-  - 🇺🇸 US | 🟢160ms | mahdibland-029
-  - 🇺🇸 US | 🟢164ms | mahdibland-030
-  - 🇺🇸 US | 🟢166ms | mahdibland-031
-  - 🇺🇸 US | 🟢167ms | mahdibland-032
-  - 🇺🇸 US | 🟢168ms | mahdibland-033
-  - 🇺🇸 US | 🟢172ms | ermaozi-yaml-034
-  - 🇯🇵 JP | 🟢232ms | mahdibland-035
-  - 🇯🇵 JP | 🟢241ms | ermaozi-yaml-036
-  - 🇯🇵 JP | 🟢263ms | mfuu-yaml-037
-  - 🇯🇵 JP | 🟢276ms | ermaozi-yaml-038
-  - 🇳🇱 NL | 🟢283ms | mahdibland-039
-  - 🇬🇧 GB | 🟢289ms | ermaozi-yaml-040
-  - 🇬🇧 GB | 🟢295ms | ermaozi-yaml-041
-  - 🇭🇰 HK | 🟢295ms | ermaozi-yaml-042
-  - 🇬🇧 GB | 🟢298ms | ermaozi-yaml-043
-  - 🏳 XX | 🟡303ms | ermaozi-yaml-044
-  - 🇺🇸 US | 🟡303ms | mahdibland-045
-  - 🏳 XX | 🟡305ms | ermaozi-yaml-046
-  - 🇺🇸 US | 🟡305ms | mahdibland-047
-  - 🇳🇱 NL | 🟡309ms | ermaozi-yaml-048
-  - 🇳🇱 NL | 🟡312ms | mahdibland-049
-  - 🇳🇱 NL | 🟡312ms | mahdibland-050
-  - 🇬🇧 GB | 🟡312ms | mahdibland-051
-  - 🇳🇱 NL | 🟡313ms | mahdibland-052
-  - 🇬🇧 GB | 🟡313ms | mahdibland-053
-  - 🇳🇱 NL | 🟡314ms | ermaozi-yaml-054
-  - 🇳🇱 NL | 🟡321ms | mahdibland-055
-  - 🇬🇧 GB | 🟡322ms | mahdibland-056
-  - 🇬🇧 GB | 🟡322ms | mahdibland-057
-  - 🇬🇧 GB | 🟡322ms | mahdibland-058
-  - 🇺🇸 US | 🟡323ms | ermaozi-yaml-059
-  - 🇬🇧 GB | 🟡323ms | mahdibland-060
-  - 🇬🇧 GB | 🟡323ms | mahdibland-061
-  - 🇬🇧 GB | 🟡323ms | mahdibland-062
-  - 🇬🇧 GB | 🟡324ms | mahdibland-063
-  - 🇬🇧 GB | 🟡324ms | mahdibland-064
-  - 🇬🇧 GB | 🟡325ms | mahdibland-065
-  - 🇬🇧 GB | 🟡325ms | mahdibland-066
-  - 🇬🇧 GB | 🟡326ms | mahdibland-067
-  - 🇳🇱 NL | 🟡327ms | ermaozi-yaml-068
-  - 🇬🇧 GB | 🟡327ms | mahdibland-069
-  - 🇬🇧 GB | 🟡327ms | mahdibland-070
-  - 🇬🇧 GB | 🟡328ms | mahdibland-071
-  - 🇫🇷 FR | 🟡329ms | ermaozi-yaml-072
-  - 🇳🇱 NL | 🟡329ms | ermaozi-yaml-073
-  - 🇬🇧 GB | 🟡329ms | mahdibland-074
-  - 🏳 XX | 🟡330ms | ermaozi-yaml-075
-  - 🇳🇱 NL | 🟡331ms | nomorewalls-076
-  - 🇬🇧 GB | 🟡335ms | mahdibland-077
-  - 🇳🇱 NL | 🟡336ms | ermaozi-yaml-078
-  - 🇫🇷 FR | 🟡337ms | ermaozi-yaml-079
-  - 🇳🇱 NL | 🟡337ms | ermaozi-yaml-080
-  - 🇳🇱 NL | 🟡337ms | ermaozi-yaml-081
-  - 🇬🇧 GB | 🟡338ms | mahdibland-082
-  - 🇫🇷 FR | 🟡339ms | ermaozi-yaml-083
-  - 🇫🇷 FR | 🟡339ms | ermaozi-yaml-084
-  - 🇬🇧 GB | 🟡339ms | mahdibland-085
-  - 🇬🇧 GB | 🟡339ms | mahdibland-086
-  - 🇫🇷 FR | 🟡340ms | ermaozi-yaml-087
-  - 🇬🇧 GB | 🟡340ms | mahdibland-088
-  - 🏳 XX | 🟡341ms | v2rayfree-089
-  - 🇩🇪 DE | 🟡341ms | v2rayfree-090
-  - 🇪🇸 ES | 🟡341ms | ermaozi-yaml-091
-  - 🇬🇧 GB | 🟡341ms | mahdibland-092
-  - 🇳🇱 NL | 🟡342ms | ermaozi-yaml-093
-  - 🇳🇱 NL | 🟡342ms | ermaozi-yaml-094
-  - 🇬🇧 GB | 🟡342ms | mahdibland-095
-  - 🇬🇧 GB | 🟡342ms | mahdibland-096
-  - 🏳 XX | 🟡344ms | v2rayfree-097
-  - 🇩🇪 DE | 🟡344ms | v2rayfree-098
-  - 🏳 XX | 🟡344ms | ermaozi-yaml-099
-  - 🏳 XX | 🟡345ms | v2rayfree-100
-  - 🇨🇭 CH | 🟡345ms | ermaozi-yaml-101
-  - 🇯🇵 JP | 🟡346ms | mahdibland-102
-  - 🇬🇧 GB | 🟡347ms | mahdibland-103
-  - 🇩🇪 DE | 🟡349ms | v2rayfree-104
-  - 🇦🇹 AT | 🟡349ms | ermaozi-yaml-105
-  - 🇨🇭 CH | 🟡349ms | ermaozi-yaml-106
-  - 🇩🇪 DE | 🟡350ms | v2rayfree-107
-  - 🏳 XX | 🟡351ms | v2rayfree-108
-  - 🏳 XX | 🟡352ms | v2rayfree-109
-  - 🏳 XX | 🟡353ms | ermaozi-yaml-110
-  - 🇬🇧 GB | 🟡353ms | ermaozi-yaml-111
-  - 🇬🇧 GB | 🟡353ms | ermaozi-yaml-112
-  - 🇩🇪 DE | 🟡355ms | v2rayfree-113
-  - 🇮🇹 IT | 🟡356ms | ermaozi-yaml-114
-  - 🇳🇱 NL | 🟡356ms | ermaozi-yaml-115
-  - 🇪🇸 ES | 🟡358ms | mahdibland-yaml-116
-  - 🇪🇸 ES | 🟡360ms | mahdibland-117
-  - 🇪🇸 ES | 🟡360ms | mahdibland-yaml-118
-  - 🇪🇸 ES | 🟡361ms | mahdibland-yaml-119
-  - 🇨🇦 CA | 🟡363ms | ermaozi-yaml-120
-  - 🇳🇱 NL | 🟡363ms | ermaozi-yaml-121
-  - 🇮🇹 IT | 🟡365ms | mahdibland-122
-  - 🏳 XX | 🟡368ms | ermaozi-yaml-123
-  - 🇺🇸 US | 🟡368ms | mahdibland-124
-  - 🇺🇸 US | 🟡372ms | ermaozi-125
-  - 🇸🇬 SG | 🟡381ms | ermaozi-yaml-126
-  - 🇸🇬 SG | 🟡387ms | ermaozi-yaml-127
-  - 🏳 XX | 🟡390ms | ermaozi-yaml-128
-  - 🏳 XX | 🟡392ms | ermaozi-yaml-129
-  - 🇩🇪 DE | 🟡392ms | ermaozi-yaml-130
-  - 🇸🇬 SG | 🟡394ms | mahdibland-131
-  - 🏳 XX | 🟡406ms | ermaozi-yaml-132
-  - 🏳 XX | 🟡408ms | ermaozi-yaml-133
-  - 🇨🇦 CA | 🟡416ms | ermaozi-yaml-134
-  - 🇻🇳 VN | 🟡420ms | ermaozi-yaml-135
-  - 🇪🇸 ES | 🟡423ms | mahdibland-136
-  - 🇪🇸 ES | 🟡429ms | mahdibland-137
-  - 🏳 XX | 🟡435ms | ermaozi-yaml-138
-  - 🇪🇸 ES | 🟡436ms | mahdibland-139
-  - 🇳🇱 NL | 🟡440ms | ermaozi-yaml-140
-  - 🇨🇦 CA | 🟡458ms | ermaozi-yaml-141
-  - 🇫🇮 FI | 🟡460ms | ermaozi-yaml-142
-  - 🇹🇼 TW | 🟡478ms | ermaozi-yaml-143
-  - 🇰🇷 KR | 🟡479ms | mahdibland-144
-  - 🇹🇼 TW | 🟡483ms | mfuu-yaml-145
-  - 🇳🇱 NL | 🟡488ms | ermaozi-yaml-146
-  - 🇷🇸 RS | 🟡492ms | ermaozi-yaml-147
-  - 🇬🇧 GB | 🟡502ms | nomorewalls-148
-  - 🏳 XX | 🟡504ms | ermaozi-yaml-149
-  - 🏳 XX | 🟡522ms | v2rayfree-150
-  - 🏳 XX | 🟡536ms | ermaozi-yaml-151
-  - 🇹🇼 TW | 🟡537ms | ermaozi-152
-  - 🇺🇸 US | 🟡539ms | ermaozi-153
-  - 🇸🇬 SG | 🟡555ms | mahdibland-154
-  - 🏳 XX | 🟡565ms | ermaozi-yaml-155
-  - 🇩🇪 DE | 🟡570ms | ermaozi-yaml-156
-  - 🇯🇵 JP | 🟡572ms | mahdibland-157
-  - 🇿🇦 ZA | 🟡590ms | ermaozi-yaml-158
-  - 🏳 XX | 🟡591ms | ermaozi-yaml-159
-  - 🏳 XX | 🟡595ms | v2rayfree-160
-  - 🇩🇪 DE | 🟡599ms | ermaozi-161
-  - 🇸🇪 SE | 🟡604ms | ermaozi-yaml-162
-  - 🇰🇷 KR | 🟡613ms | ermaozi-yaml-163
-  - 🇭🇷 HR | 🟡615ms | ermaozi-yaml-164
-  - 🇷🇺 RU | 🟡616ms | ermaozi-yaml-165
-  - 🏳 XX | 🟡626ms | ermaozi-yaml-166
-  - 🇺🇸 US | 🟡646ms | mahdibland-167
-  - 🏳 XX | 🟡649ms | ermaozi-yaml-168
-  - 🇩🇪 DE | 🟡655ms | ermaozi-yaml-169
-  - 🇸🇬 SG | 🟡681ms | zhuhaiuk-170
-  - 🇩🇪 DE | 🟡743ms | ermaozi-yaml-171
-  - 🇩🇪 DE | 🟡793ms | ermaozi-yaml-172
-  - 🏳 XX | 🟡793ms | ermaozi-yaml-173
-  - 🇦🇪 AE | 🟠811ms | ermaozi-yaml-174
-  - 🇮🇳 IN | 🟠860ms | ermaozi-yaml-175
-  - 🏳 XX | 🟠930ms | ermaozi-yaml-176
-  - 🇭🇷 HR | 🟠964ms | ermaozi-yaml-177
-  - 🏳 XX | 🟠996ms | ermaozi-yaml-178
-  - 🏳 XX | 🟠1040ms | v2rayfree-179
-  - 🇿🇦 ZA | 🟠1050ms | ermaozi-yaml-180
-  - 🏳 XX | 🟠1102ms | v2rayfree-181
-  - 🇯🇵 JP | 🟠1165ms | ermaozi-yaml-182
-  - 🇯🇵 JP | 🟠1232ms | mahdibland-183
-  - 🇬🇧 GB | 🟠1372ms | mahdibland-184
-  - 🇳🇱 NL | 🟠1406ms | ermaozi-yaml-185
-  - 🇨🇦 CA | 🔴1507ms | ermaozi-yaml-186
-  - 🇩🇪 DE | 🔴1634ms | ermaozi-yaml-187
-  - 🏳 XX | 🔴1671ms | mahdibland-yaml-188
-  - 🏳 XX | 🔴1672ms | mahdibland-yaml-189
-  - 🏳 XX | 🔴1681ms | mahdibland-yaml-190
-  - 🇬🇧 GB | 🔴1937ms | mahdibland-191
-  - 🇳🇱 NL | 🔴1954ms | ermaozi-192
-  - 🇨🇦 CA | 🔴2285ms | mahdibland-193
-  - 🇩🇪 DE | 🔴2366ms | v2rayfree-194
-  - 🇬🇧 GB | 🔴2371ms | mahdibland-195
-  - 🇬🇧 GB | 🔴2535ms | mahdibland-196
-  - 🏳 XX | 🔴2581ms | ermaozi-yaml-197
-  - 🇬🇧 GB | 🔴2621ms | zhuhaiuk-198
-  - 🇺🇸 US | 🔴2696ms | mahdibland-199
-  - 🇭🇰 HK | 🔴2708ms | mahdibland-200
-  - 🇸🇬 SG | 🔴2824ms | ermaozi-yaml-201
-  - 🏳 XX | 🔴2958ms | v2rayfree-202
+  - 🇺🇸 US | 🟢138ms | ermaozi-yaml-013
+  - 🇺🇸 US | 🟢139ms | mahdibland-014
+  - 🇺🇸 US | 🟢141ms | mahdibland-015
+  - 🇺🇸 US | 🟢142ms | mahdibland-016
+  - 🇺🇸 US | 🟢143ms | mahdibland-017
+  - 🇨🇦 CA | 🟢150ms | mahdibland-018
+  - 🇺🇸 US | 🟢151ms | mahdibland-019
+  - 🇺🇸 US | 🟢152ms | mahdibland-020
+  - 🇺🇸 US | 🟢152ms | mahdibland-021
+  - 🇺🇸 US | 🟢155ms | mahdibland-022
+  - 🇨🇦 CA | 🟢156ms | ermaozi-yaml-023
+  - 🇺🇸 US | 🟢156ms | mahdibland-024
+  - 🇺🇸 US | 🟢159ms | mahdibland-025
+  - 🇺🇸 US | 🟢159ms | mahdibland-026
+  - 🇺🇸 US | 🟢162ms | mahdibland-027
+  - 🇺🇸 US | 🟢164ms | mahdibland-028
+  - 🇺🇸 US | 🟢167ms | mahdibland-029
+  - 🇺🇸 US | 🟢177ms | ermaozi-yaml-030
+  - 🇺🇸 US | 🟢210ms | mahdibland-031
+  - 🇺🇸 US | 🟢213ms | ermaozi-yaml-032
+  - 🇯🇵 JP | 🟢226ms | mahdibland-033
+  - 🇯🇵 JP | 🟢233ms | nomorewalls-034
+  - 🇯🇵 JP | 🟢234ms | nomorewalls-035
+  - 🇯🇵 JP | 🟢235ms | nomorewalls-036
+  - 🇯🇵 JP | 🟢238ms | ermaozi-yaml-037
+  - 🇯🇵 JP | 🟢238ms | nomorewalls-038
+  - 🇯🇵 JP | 🟢239ms | nomorewalls-039
+  - 🇯🇵 JP | 🟢242ms | nomorewalls-040
+  - 🇯🇵 JP | 🟢242ms | nomorewalls-041
+  - 🇯🇵 JP | 🟢245ms | nomorewalls-042
+  - 🇯🇵 JP | 🟢258ms | mfuu-yaml-043
+  - 🇯🇵 JP | 🟢259ms | mahdibland-044
+  - 🇯🇵 JP | 🟢260ms | nomorewalls-045
+  - 🇯🇵 JP | 🟢263ms | nomorewalls-046
+  - 🇯🇵 JP | 🟢266ms | nomorewalls-047
+  - 🇯🇵 JP | 🟢267ms | nomorewalls-048
+  - 🇯🇵 JP | 🟢267ms | nomorewalls-049
+  - 🇯🇵 JP | 🟢269ms | nomorewalls-050
+  - 🇯🇵 JP | 🟢269ms | nomorewalls-051
+  - 🇯🇵 JP | 🟢271ms | nomorewalls-052
+  - 🇯🇵 JP | 🟢271ms | nomorewalls-053
+  - 🇯🇵 JP | 🟢271ms | nomorewalls-054
+  - 🇯🇵 JP | 🟢272ms | nomorewalls-055
+  - 🇯🇵 JP | 🟢272ms | nomorewalls-056
+  - 🇳🇱 NL | 🟢277ms | mahdibland-057
+  - 🇳🇱 NL | 🟢281ms | mahdibland-yaml-058
+  - 🇬🇧 GB | 🟢288ms | ermaozi-yaml-059
+  - 🇬🇧 GB | 🟢289ms | mahdibland-yaml-060
+  - 🇺🇸 US | 🟢296ms | ermaozi-061
+  - 🇬🇧 GB | 🟢297ms | ermaozi-yaml-062
+  - 🇳🇱 NL | 🟢298ms | mahdibland-063
+  - 🇩🇪 DE | 🟢299ms | mahdibland-yaml-064
+  - 🇬🇧 GB | 🟡303ms | ermaozi-yaml-065
+  - 🇳🇱 NL | 🟡304ms | ermaozi-yaml-066
+  - 🇳🇱 NL | 🟡306ms | ermaozi-yaml-067
+  - 🇬🇧 GB | 🟡309ms | ermaozi-yaml-068
+  - 🇳🇱 NL | 🟡310ms | mahdibland-069
+  - 🇬🇧 GB | 🟡312ms | mahdibland-070
+  - 🇩🇪 DE | 🟡313ms | mahdibland-yaml-071
+  - 🇳🇱 NL | 🟡317ms | ermaozi-yaml-072
+  - 🇳🇱 NL | 🟡321ms | ermaozi-yaml-073
+  - 🇬🇧 GB | 🟡321ms | mahdibland-074
+  - 🇳🇱 NL | 🟡322ms | ermaozi-yaml-075
+  - 🇬🇧 GB | 🟡322ms | mahdibland-076
+  - 🇬🇧 GB | 🟡323ms | mahdibland-077
+  - 🇬🇧 GB | 🟡323ms | mahdibland-078
+  - 🇬🇧 GB | 🟡323ms | mahdibland-079
+  - 🇬🇧 GB | 🟡324ms | mahdibland-080
+  - 🇳🇱 NL | 🟡325ms | ermaozi-yaml-081
+  - 🇳🇱 NL | 🟡326ms | ermaozi-yaml-082
+  - 🇳🇱 NL | 🟡326ms | ermaozi-yaml-083
+  - 🇳🇱 NL | 🟡326ms | ermaozi-yaml-084
+  - 🇬🇧 GB | 🟡326ms | mahdibland-085
+  - 🇬🇧 GB | 🟡326ms | mahdibland-086
+  - 🇬🇧 GB | 🟡327ms | mahdibland-yaml-087
+  - 🇫🇷 FR | 🟡328ms | ermaozi-yaml-088
+  - 🇬🇧 GB | 🟡328ms | mahdibland-089
+  - 🇳🇱 NL | 🟡329ms | ermaozi-yaml-090
+  - 🇬🇧 GB | 🟡329ms | mahdibland-091
+  - 🇺🇸 US | 🟡330ms | ermaozi-yaml-092
+  - 🇬🇧 GB | 🟡330ms | mahdibland-093
+  - 🇬🇧 GB | 🟡331ms | mahdibland-094
+  - 🇫🇷 FR | 🟡333ms | ermaozi-yaml-095
+  - 🇫🇷 FR | 🟡334ms | ermaozi-yaml-096
+  - 🇬🇧 GB | 🟡334ms | mahdibland-097
+  - 🇫🇷 FR | 🟡335ms | ermaozi-yaml-098
+  - 🇳🇱 NL | 🟡337ms | ermaozi-yaml-099
+  - 🇬🇧 GB | 🟡338ms | mahdibland-100
+  - 🇬🇧 GB | 🟡338ms | mahdibland-101
+  - 🇬🇧 GB | 🟡338ms | mahdibland-102
+  - 🇫🇷 FR | 🟡339ms | ermaozi-yaml-103
+  - 🇬🇧 GB | 🟡339ms | mahdibland-104
+  - 🇳🇱 NL | 🟡340ms | ermaozi-yaml-105
+  - 🇬🇧 GB | 🟡340ms | mahdibland-106
+  - 🇫🇷 FR | 🟡341ms | ermaozi-yaml-107
+  - 🏳 XX | 🟡342ms | v2rayfree-108
+  - 🇩🇪 DE | 🟡343ms | v2rayfree-109
+  - 🏳 XX | 🟡345ms | v2rayfree-110
+  - 🇩🇪 DE | 🟡345ms | v2rayfree-111
+  - 🇬🇧 GB | 🟡345ms | mahdibland-112
+  - 🇬🇧 GB | 🟡346ms | ermaozi-yaml-113
+  - 🇳🇱 NL | 🟡346ms | ermaozi-yaml-114
+  - 🏳 XX | 🟡347ms | v2rayfree-115
+  - 🇮🇹 IT | 🟡347ms | ermaozi-yaml-116
+  - 🇨🇭 CH | 🟡348ms | ermaozi-yaml-117
+  - 🇸🇪 SE | 🟡349ms | ermaozi-yaml-118
+  - 🇬🇧 GB | 🟡349ms | mahdibland-119
+  - 🇬🇧 GB | 🟡349ms | mahdibland-120
+  - 🇩🇪 DE | 🟡350ms | v2rayfree-121
+  - 🇦🇹 AT | 🟡350ms | ermaozi-yaml-122
+  - 🇬🇧 GB | 🟡350ms | ermaozi-yaml-123
+  - 🏳 XX | 🟡351ms | v2rayfree-124
+  - 🇩🇪 DE | 🟡351ms | v2rayfree-125
+  - 🇩🇪 DE | 🟡351ms | v2rayfree-126
+  - 🇬🇧 GB | 🟡352ms | mahdibland-127
+  - 🇬🇧 GB | 🟡353ms | mahdibland-128
+  - 🇮🇹 IT | 🟡355ms | ermaozi-yaml-129
+  - 🇰🇷 KR | 🟡355ms | ermaozi-yaml-130
+  - 🏳 XX | 🟡356ms | v2rayfree-131
+  - 🇳🇱 NL | 🟡358ms | mahdibland-132
+  - 🇬🇧 GB | 🟡359ms | mahdibland-133
+  - 🇬🇧 GB | 🟡360ms | mahdibland-134
+  - 🇩🇪 DE | 🟡372ms | ermaozi-yaml-135
+  - 🇸🇬 SG | 🟡372ms | mahdibland-136
+  - 🇦🇹 AT | 🟡374ms | ermaozi-yaml-137
+  - 🇸🇬 SG | 🟡378ms | ermaozi-yaml-138
+  - 🇬🇧 GB | 🟡380ms | mahdibland-139
+  - 🇸🇬 SG | 🟡381ms | ermaozi-yaml-140
+  - 🇯🇵 JP | 🟡383ms | ermaozi-yaml-141
+  - 🇸🇬 SG | 🟡398ms | mahdibland-142
+  - 🇯🇵 JP | 🟡399ms | nomorewalls-143
+  - 🇬🇧 GB | 🟡415ms | ermaozi-yaml-144
+  - 🇨🇭 CH | 🟡417ms | ermaozi-yaml-145
+  - 🇩🇪 DE | 🟡418ms | ermaozi-yaml-146
+  - 🇺🇸 US | 🟡425ms | mahdibland-147
+  - 🇨🇭 CH | 🟡426ms | mahdibland-yaml-148
+  - 🇺🇸 US | 🟡435ms | mahdibland-149
+  - 🏳 XX | 🟡437ms | ermaozi-yaml-150
+  - 🇬🇧 GB | 🟡460ms | mahdibland-151
+  - 🇬🇧 GB | 🟡467ms | mahdibland-152
+  - 🇫🇷 FR | 🟡469ms | ermaozi-yaml-153
+  - 🇹🇼 TW | 🟡478ms | mfuu-yaml-154
+  - 🇰🇷 KR | 🟡479ms | mahdibland-155
+  - 🇩🇪 DE | 🟡489ms | ermaozi-yaml-156
+  - 🇸🇬 SG | 🟡494ms | ermaozi-yaml-157
+  - 🇬🇧 GB | 🟡497ms | ermaozi-yaml-158
+  - 🏳 XX | 🟡510ms | ermaozi-yaml-159
+  - 🇳🇱 NL | 🟡512ms | ermaozi-yaml-160
+  - 🏳 XX | 🟡513ms | ermaozi-yaml-161
+  - 🏳 XX | 🟡519ms | ermaozi-yaml-162
+  - 🇩🇪 DE | 🟡536ms | v2rayfree-163
+  - 🇬🇧 GB | 🟡546ms | ermaozi-164
+  - 🇺🇸 US | 🟡546ms | mahdibland-165
+  - 🇺🇸 US | 🟡560ms | mahdibland-166
+  - 🇯🇵 JP | 🟡574ms | mahdibland-167
+  - 🇿🇦 ZA | 🟡579ms | ermaozi-yaml-168
+  - 🇩🇪 DE | 🟡580ms | ermaozi-yaml-169
+  - 🇸🇪 SE | 🟡582ms | ermaozi-yaml-170
+  - 🇿🇦 ZA | 🟡589ms | ermaozi-yaml-171
+  - 🇸🇬 SG | 🟡589ms | mahdibland-172
+  - 🏳 XX | 🟡611ms | ermaozi-yaml-173
+  - 🏳 XX | 🟡618ms | ermaozi-yaml-174
+  - 🇨🇦 CA | 🟡631ms | ermaozi-yaml-175
+  - 🇺🇸 US | 🟡687ms | mahdibland-176
+  - 🇯🇵 JP | 🟡706ms | nomorewalls-177
+  - 🇷🇺 RU | 🟡708ms | ermaozi-yaml-178
+  - 🇯🇵 JP | 🟡708ms | nomorewalls-179
+  - 🇯🇵 JP | 🟡785ms | nomorewalls-180
+  - 🇯🇵 JP | 🟡785ms | nomorewalls-181
+  - 🇦🇪 AE | 🟡800ms | ermaozi-yaml-182
+  - 🏳 XX | 🟠819ms | ermaozi-yaml-183
+  - 🇦🇪 AE | 🟠826ms | ermaozi-yaml-184
+  - 🇬🇧 GB | 🟠838ms | mahdibland-185
+  - 🇬🇧 GB | 🟠859ms | mahdibland-186
+  - 🇭🇰 HK | 🟠873ms | mahdibland-yaml-187
+  - 🇫🇮 FI | 🟠924ms | ermaozi-yaml-188
+  - 🏳 XX | 🟠1149ms | ermaozi-yaml-189
+  - 🇮🇳 IN | 🟠1268ms | ermaozi-yaml-190
+  - 🇬🇧 GB | 🟠1364ms | mahdibland-191
+  - 🇨🇦 CA | 🟠1483ms | ermaozi-yaml-192
+  - 🇹🇼 TW | 🟠1488ms | ermaozi-yaml-193
+  - 🇺🇸 US | 🔴1649ms | mahdibland-194
+  - 🇰🇷 KR | 🔴1765ms | ermaozi-yaml-195
+  - 🇺🇸 US | 🔴2003ms | mahdibland-196
+  - 🇬🇧 GB | 🔴2037ms | ermaozi-yaml-197
+  - 🏳 XX | 🔴2112ms | v2rayfree-198
+  - 🇳🇱 NL | 🔴2138ms | ermaozi-yaml-199
+  - 🇬🇧 GB | 🔴2200ms | zhuhaiuk-200
+  - 🇺🇸 US | 🔴2433ms | ermaozi-yaml-201
+  - 🇩🇪 DE | 🔴2957ms | ermaozi-202
 - name: 🌍 全球直连
   type: select
   proxies:
   - DIRECT
   - 🚀 节点选择
-- name: 🇺🇸 US
-  type: url-test
-  url: https://www.gstatic.com/generate_204
-  interval: 300
-  tolerance: 50
-  proxies:
-  - 🇺🇸 US | 🟢52ms | ermaozi-yaml-001
-  - 🇺🇸 US | 🟢53ms | ermaozi-yaml-002
-  - 🇺🇸 US | 🟢69ms | mahdibland-003
-  - 🇺🇸 US | 🟢82ms | ermaozi-004
-  - 🇺🇸 US | 🟢90ms | mahdibland-005
-  - 🇺🇸 US | 🟢91ms | mahdibland-006
-  - 🇺🇸 US | 🟢94ms | mahdibland-007
-  - 🇺🇸 US | 🟢95ms | mahdibland-008
-  - 🇺🇸 US | 🟢113ms | ermaozi-yaml-009
-  - 🇺🇸 US | 🟢122ms | mahdibland-010
-  - 🇺🇸 US | 🟢124ms | mahdibland-011
-  - 🇺🇸 US | 🟢125ms | mahdibland-012
-  - 🇺🇸 US | 🟢125ms | mahdibland-013
-  - 🇺🇸 US | 🟢125ms | mahdibland-014
-  - 🇺🇸 US | 🟢127ms | mahdibland-015
-  - 🇺🇸 US | 🟢138ms | mahdibland-017
-  - 🇺🇸 US | 🟢140ms | mahdibland-018
-  - 🇺🇸 US | 🟢140ms | mahdibland-019
-  - 🇺🇸 US | 🟢142ms | mahdibland-020
-  - 🇺🇸 US | 🟢145ms | mahdibland-021
-  - 🇺🇸 US | 🟢145ms | mahdibland-022
-  - 🇺🇸 US | 🟢146ms | mahdibland-023
-  - 🇺🇸 US | 🟢155ms | mahdibland-025
-  - 🇺🇸 US | 🟢156ms | mahdibland-026
-  - 🇺🇸 US | 🟢157ms | mahdibland-027
-  - 🇺🇸 US | 🟢157ms | mahdibland-028
-  - 🇺🇸 US | 🟢160ms | mahdibland-029
-  - 🇺🇸 US | 🟢164ms | mahdibland-030
-  - 🇺🇸 US | 🟢166ms | mahdibland-031
-  - 🇺🇸 US | 🟢167ms | mahdibland-032
-  - 🇺🇸 US | 🟢168ms | mahdibland-033
-  - 🇺🇸 US | 🟢172ms | ermaozi-yaml-034
-  - 🇺🇸 US | 🟡303ms | mahdibland-045
-  - 🇺🇸 US | 🟡305ms | mahdibland-047
-  - 🇺🇸 US | 🟡323ms | ermaozi-yaml-059
-  - 🇺🇸 US | 🟡368ms | mahdibland-124
-  - 🇺🇸 US | 🟡372ms | ermaozi-125
-  - 🇺🇸 US | 🟡539ms | ermaozi-153
-  - 🇺🇸 US | 🟡646ms | mahdibland-167
-  - 🇺🇸 US | 🔴2696ms | mahdibland-199
 - name: 🇬🇧 GB
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
   proxies:
-  - 🇬🇧 GB | 🟢289ms | ermaozi-yaml-040
-  - 🇬🇧 GB | 🟢295ms | ermaozi-yaml-041
-  - 🇬🇧 GB | 🟢298ms | ermaozi-yaml-043
-  - 🇬🇧 GB | 🟡312ms | mahdibland-051
-  - 🇬🇧 GB | 🟡313ms | mahdibland-053
-  - 🇬🇧 GB | 🟡322ms | mahdibland-056
-  - 🇬🇧 GB | 🟡322ms | mahdibland-057
-  - 🇬🇧 GB | 🟡322ms | mahdibland-058
-  - 🇬🇧 GB | 🟡323ms | mahdibland-060
-  - 🇬🇧 GB | 🟡323ms | mahdibland-061
-  - 🇬🇧 GB | 🟡323ms | mahdibland-062
-  - 🇬🇧 GB | 🟡324ms | mahdibland-063
-  - 🇬🇧 GB | 🟡324ms | mahdibland-064
-  - 🇬🇧 GB | 🟡325ms | mahdibland-065
-  - 🇬🇧 GB | 🟡325ms | mahdibland-066
-  - 🇬🇧 GB | 🟡326ms | mahdibland-067
-  - 🇬🇧 GB | 🟡327ms | mahdibland-069
-  - 🇬🇧 GB | 🟡327ms | mahdibland-070
-  - 🇬🇧 GB | 🟡328ms | mahdibland-071
-  - 🇬🇧 GB | 🟡329ms | mahdibland-074
-  - 🇬🇧 GB | 🟡335ms | mahdibland-077
-  - 🇬🇧 GB | 🟡338ms | mahdibland-082
-  - 🇬🇧 GB | 🟡339ms | mahdibland-085
-  - 🇬🇧 GB | 🟡339ms | mahdibland-086
-  - 🇬🇧 GB | 🟡340ms | mahdibland-088
-  - 🇬🇧 GB | 🟡341ms | mahdibland-092
-  - 🇬🇧 GB | 🟡342ms | mahdibland-095
-  - 🇬🇧 GB | 🟡342ms | mahdibland-096
-  - 🇬🇧 GB | 🟡347ms | mahdibland-103
-  - 🇬🇧 GB | 🟡353ms | ermaozi-yaml-111
-  - 🇬🇧 GB | 🟡353ms | ermaozi-yaml-112
-  - 🇬🇧 GB | 🟡502ms | nomorewalls-148
-  - 🇬🇧 GB | 🟠1372ms | mahdibland-184
-  - 🇬🇧 GB | 🔴1937ms | mahdibland-191
-  - 🇬🇧 GB | 🔴2371ms | mahdibland-195
-  - 🇬🇧 GB | 🔴2535ms | mahdibland-196
-  - 🇬🇧 GB | 🔴2621ms | zhuhaiuk-198
-- name: 🏳 XX
+  - 🇬🇧 GB | 🟢288ms | ermaozi-yaml-059
+  - 🇬🇧 GB | 🟢289ms | mahdibland-yaml-060
+  - 🇬🇧 GB | 🟢297ms | ermaozi-yaml-062
+  - 🇬🇧 GB | 🟡303ms | ermaozi-yaml-065
+  - 🇬🇧 GB | 🟡309ms | ermaozi-yaml-068
+  - 🇬🇧 GB | 🟡312ms | mahdibland-070
+  - 🇬🇧 GB | 🟡321ms | mahdibland-074
+  - 🇬🇧 GB | 🟡322ms | mahdibland-076
+  - 🇬🇧 GB | 🟡323ms | mahdibland-077
+  - 🇬🇧 GB | 🟡323ms | mahdibland-078
+  - 🇬🇧 GB | 🟡323ms | mahdibland-079
+  - 🇬🇧 GB | 🟡324ms | mahdibland-080
+  - 🇬🇧 GB | 🟡326ms | mahdibland-085
+  - 🇬🇧 GB | 🟡326ms | mahdibland-086
+  - 🇬🇧 GB | 🟡327ms | mahdibland-yaml-087
+  - 🇬🇧 GB | 🟡328ms | mahdibland-089
+  - 🇬🇧 GB | 🟡329ms | mahdibland-091
+  - 🇬🇧 GB | 🟡330ms | mahdibland-093
+  - 🇬🇧 GB | 🟡331ms | mahdibland-094
+  - 🇬🇧 GB | 🟡334ms | mahdibland-097
+  - 🇬🇧 GB | 🟡338ms | mahdibland-100
+  - 🇬🇧 GB | 🟡338ms | mahdibland-101
+  - 🇬🇧 GB | 🟡338ms | mahdibland-102
+  - 🇬🇧 GB | 🟡339ms | mahdibland-104
+  - 🇬🇧 GB | 🟡340ms | mahdibland-106
+  - 🇬🇧 GB | 🟡345ms | mahdibland-112
+  - 🇬🇧 GB | 🟡346ms | ermaozi-yaml-113
+  - 🇬🇧 GB | 🟡349ms | mahdibland-119
+  - 🇬🇧 GB | 🟡349ms | mahdibland-120
+  - 🇬🇧 GB | 🟡350ms | ermaozi-yaml-123
+  - 🇬🇧 GB | 🟡352ms | mahdibland-127
+  - 🇬🇧 GB | 🟡353ms | mahdibland-128
+  - 🇬🇧 GB | 🟡359ms | mahdibland-133
+  - 🇬🇧 GB | 🟡360ms | mahdibland-134
+  - 🇬🇧 GB | 🟡380ms | mahdibland-139
+  - 🇬🇧 GB | 🟡415ms | ermaozi-yaml-144
+  - 🇬🇧 GB | 🟡460ms | mahdibland-151
+  - 🇬🇧 GB | 🟡467ms | mahdibland-152
+  - 🇬🇧 GB | 🟡497ms | ermaozi-yaml-158
+  - 🇬🇧 GB | 🟡546ms | ermaozi-164
+  - 🇬🇧 GB | 🟠838ms | mahdibland-185
+  - 🇬🇧 GB | 🟠859ms | mahdibland-186
+  - 🇬🇧 GB | 🟠1364ms | mahdibland-191
+  - 🇬🇧 GB | 🔴2037ms | ermaozi-yaml-197
+  - 🇬🇧 GB | 🔴2200ms | zhuhaiuk-200
+- name: 🇺🇸 US
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
   proxies:
-  - 🏳 XX | 🟢137ms | ermaozi-yaml-016
-  - 🏳 XX | 🟡303ms | ermaozi-yaml-044
-  - 🏳 XX | 🟡305ms | ermaozi-yaml-046
-  - 🏳 XX | 🟡330ms | ermaozi-yaml-075
-  - 🏳 XX | 🟡341ms | v2rayfree-089
-  - 🏳 XX | 🟡344ms | v2rayfree-097
-  - 🏳 XX | 🟡344ms | ermaozi-yaml-099
-  - 🏳 XX | 🟡345ms | v2rayfree-100
-  - 🏳 XX | 🟡351ms | v2rayfree-108
-  - 🏳 XX | 🟡352ms | v2rayfree-109
-  - 🏳 XX | 🟡353ms | ermaozi-yaml-110
-  - 🏳 XX | 🟡368ms | ermaozi-yaml-123
-  - 🏳 XX | 🟡390ms | ermaozi-yaml-128
-  - 🏳 XX | 🟡392ms | ermaozi-yaml-129
-  - 🏳 XX | 🟡406ms | ermaozi-yaml-132
-  - 🏳 XX | 🟡408ms | ermaozi-yaml-133
-  - 🏳 XX | 🟡435ms | ermaozi-yaml-138
-  - 🏳 XX | 🟡504ms | ermaozi-yaml-149
-  - 🏳 XX | 🟡522ms | v2rayfree-150
-  - 🏳 XX | 🟡536ms | ermaozi-yaml-151
-  - 🏳 XX | 🟡565ms | ermaozi-yaml-155
-  - 🏳 XX | 🟡591ms | ermaozi-yaml-159
-  - 🏳 XX | 🟡595ms | v2rayfree-160
-  - 🏳 XX | 🟡626ms | ermaozi-yaml-166
-  - 🏳 XX | 🟡649ms | ermaozi-yaml-168
-  - 🏳 XX | 🟡793ms | ermaozi-yaml-173
-  - 🏳 XX | 🟠930ms | ermaozi-yaml-176
-  - 🏳 XX | 🟠996ms | ermaozi-yaml-178
-  - 🏳 XX | 🟠1040ms | v2rayfree-179
-  - 🏳 XX | 🟠1102ms | v2rayfree-181
-  - 🏳 XX | 🔴1671ms | mahdibland-yaml-188
-  - 🏳 XX | 🔴1672ms | mahdibland-yaml-189
-  - 🏳 XX | 🔴1681ms | mahdibland-yaml-190
-  - 🏳 XX | 🔴2581ms | ermaozi-yaml-197
-  - 🏳 XX | 🔴2958ms | v2rayfree-202
-- name: 🇳🇱 NL
-  type: url-test
-  url: https://www.gstatic.com/generate_204
-  interval: 300
-  tolerance: 50
-  proxies:
-  - 🇳🇱 NL | 🟢283ms | mahdibland-039
-  - 🇳🇱 NL | 🟡309ms | ermaozi-yaml-048
-  - 🇳🇱 NL | 🟡312ms | mahdibland-049
-  - 🇳🇱 NL | 🟡312ms | mahdibland-050
-  - 🇳🇱 NL | 🟡313ms | mahdibland-052
-  - 🇳🇱 NL | 🟡314ms | ermaozi-yaml-054
-  - 🇳🇱 NL | 🟡321ms | mahdibland-055
-  - 🇳🇱 NL | 🟡327ms | ermaozi-yaml-068
-  - 🇳🇱 NL | 🟡329ms | ermaozi-yaml-073
-  - 🇳🇱 NL | 🟡331ms | nomorewalls-076
-  - 🇳🇱 NL | 🟡336ms | ermaozi-yaml-078
-  - 🇳🇱 NL | 🟡337ms | ermaozi-yaml-080
-  - 🇳🇱 NL | 🟡337ms | ermaozi-yaml-081
-  - 🇳🇱 NL | 🟡342ms | ermaozi-yaml-093
-  - 🇳🇱 NL | 🟡342ms | ermaozi-yaml-094
-  - 🇳🇱 NL | 🟡356ms | ermaozi-yaml-115
-  - 🇳🇱 NL | 🟡363ms | ermaozi-yaml-121
-  - 🇳🇱 NL | 🟡440ms | ermaozi-yaml-140
-  - 🇳🇱 NL | 🟡488ms | ermaozi-yaml-146
-  - 🇳🇱 NL | 🟠1406ms | ermaozi-yaml-185
-  - 🇳🇱 NL | 🔴1954ms | ermaozi-192
-- name: 🇩🇪 DE
-  type: url-test
-  url: https://www.gstatic.com/generate_204
-  interval: 300
-  tolerance: 50
-  proxies:
-  - 🇩🇪 DE | 🟡341ms | v2rayfree-090
-  - 🇩🇪 DE | 🟡344ms | v2rayfree-098
-  - 🇩🇪 DE | 🟡349ms | v2rayfree-104
-  - 🇩🇪 DE | 🟡350ms | v2rayfree-107
-  - 🇩🇪 DE | 🟡355ms | v2rayfree-113
-  - 🇩🇪 DE | 🟡392ms | ermaozi-yaml-130
-  - 🇩🇪 DE | 🟡570ms | ermaozi-yaml-156
-  - 🇩🇪 DE | 🟡599ms | ermaozi-161
-  - 🇩🇪 DE | 🟡655ms | ermaozi-yaml-169
-  - 🇩🇪 DE | 🟡743ms | ermaozi-yaml-171
-  - 🇩🇪 DE | 🟡793ms | ermaozi-yaml-172
-  - 🇩🇪 DE | 🔴1634ms | ermaozi-yaml-187
-  - 🇩🇪 DE | 🔴2366ms | v2rayfree-194
-- name: 🇪🇸 ES
-  type: url-test
-  url: https://www.gstatic.com/generate_204
-  interval: 300
-  tolerance: 50
-  proxies:
-  - 🇪🇸 ES | 🟡341ms | ermaozi-yaml-091
-  - 🇪🇸 ES | 🟡358ms | mahdibland-yaml-116
-  - 🇪🇸 ES | 🟡360ms | mahdibland-117
-  - 🇪🇸 ES | 🟡360ms | mahdibland-yaml-118
-  - 🇪🇸 ES | 🟡361ms | mahdibland-yaml-119
-  - 🇪🇸 ES | 🟡423ms | mahdibland-136
-  - 🇪🇸 ES | 🟡429ms | mahdibland-137
-  - 🇪🇸 ES | 🟡436ms | mahdibland-139
+  - 🇺🇸 US | 🟢53ms | ermaozi-yaml-001
+  - 🇺🇸 US | 🟢67ms | mahdibland-002
+  - 🇺🇸 US | 🟢90ms | mahdibland-003
+  - 🇺🇸 US | 🟢90ms | mahdibland-004
+  - 🇺🇸 US | 🟢92ms | mahdibland-005
+  - 🇺🇸 US | 🟢94ms | ermaozi-yaml-006
+  - 🇺🇸 US | 🟢94ms | mahdibland-007
+  - 🇺🇸 US | 🟢114ms | ermaozi-yaml-008
+  - 🇺🇸 US | 🟢116ms | mahdibland-009
+  - 🇺🇸 US | 🟢122ms | mahdibland-010
+  - 🇺🇸 US | 🟢124ms | mahdibland-011
+  - 🇺🇸 US | 🟢125ms | mahdibland-012
+  - 🇺🇸 US | 🟢138ms | ermaozi-yaml-013
+  - 🇺🇸 US | 🟢139ms | mahdibland-014
+  - 🇺🇸 US | 🟢141ms | mahdibland-015
+  - 🇺🇸 US | 🟢142ms | mahdibland-016
+  - 🇺🇸 US | 🟢143ms | mahdibland-017
+  - 🇺🇸 US | 🟢151ms | mahdibland-019
+  - 🇺🇸 US | 🟢152ms | mahdibland-020
+  - 🇺🇸 US | 🟢152ms | mahdibland-021
+  - 🇺🇸 US | 🟢155ms | mahdibland-022
+  - 🇺🇸 US | 🟢156ms | mahdibland-024
+  - 🇺🇸 US | 🟢159ms | mahdibland-025
+  - 🇺🇸 US | 🟢159ms | mahdibland-026
+  - 🇺🇸 US | 🟢162ms | mahdibland-027
+  - 🇺🇸 US | 🟢164ms | mahdibland-028
+  - 🇺🇸 US | 🟢167ms | mahdibland-029
+  - 🇺🇸 US | 🟢177ms | ermaozi-yaml-030
+  - 🇺🇸 US | 🟢210ms | mahdibland-031
+  - 🇺🇸 US | 🟢213ms | ermaozi-yaml-032
+  - 🇺🇸 US | 🟢296ms | ermaozi-061
+  - 🇺🇸 US | 🟡330ms | ermaozi-yaml-092
+  - 🇺🇸 US | 🟡425ms | mahdibland-147
+  - 🇺🇸 US | 🟡435ms | mahdibland-149
+  - 🇺🇸 US | 🟡546ms | mahdibland-165
+  - 🇺🇸 US | 🟡560ms | mahdibland-166
+  - 🇺🇸 US | 🟡687ms | mahdibland-176
+  - 🇺🇸 US | 🔴1649ms | mahdibland-194
+  - 🇺🇸 US | 🔴2003ms | mahdibland-196
+  - 🇺🇸 US | 🔴2433ms | ermaozi-yaml-201
 - name: 🇯🇵 JP
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
   proxies:
-  - 🇯🇵 JP | 🟢232ms | mahdibland-035
-  - 🇯🇵 JP | 🟢241ms | ermaozi-yaml-036
-  - 🇯🇵 JP | 🟢263ms | mfuu-yaml-037
-  - 🇯🇵 JP | 🟢276ms | ermaozi-yaml-038
-  - 🇯🇵 JP | 🟡346ms | mahdibland-102
-  - 🇯🇵 JP | 🟡572ms | mahdibland-157
-  - 🇯🇵 JP | 🟠1165ms | ermaozi-yaml-182
-  - 🇯🇵 JP | 🟠1232ms | mahdibland-183
-- name: 🇨🇦 CA
+  - 🇯🇵 JP | 🟢226ms | mahdibland-033
+  - 🇯🇵 JP | 🟢233ms | nomorewalls-034
+  - 🇯🇵 JP | 🟢234ms | nomorewalls-035
+  - 🇯🇵 JP | 🟢235ms | nomorewalls-036
+  - 🇯🇵 JP | 🟢238ms | ermaozi-yaml-037
+  - 🇯🇵 JP | 🟢238ms | nomorewalls-038
+  - 🇯🇵 JP | 🟢239ms | nomorewalls-039
+  - 🇯🇵 JP | 🟢242ms | nomorewalls-040
+  - 🇯🇵 JP | 🟢242ms | nomorewalls-041
+  - 🇯🇵 JP | 🟢245ms | nomorewalls-042
+  - 🇯🇵 JP | 🟢258ms | mfuu-yaml-043
+  - 🇯🇵 JP | 🟢259ms | mahdibland-044
+  - 🇯🇵 JP | 🟢260ms | nomorewalls-045
+  - 🇯🇵 JP | 🟢263ms | nomorewalls-046
+  - 🇯🇵 JP | 🟢266ms | nomorewalls-047
+  - 🇯🇵 JP | 🟢267ms | nomorewalls-048
+  - 🇯🇵 JP | 🟢267ms | nomorewalls-049
+  - 🇯🇵 JP | 🟢269ms | nomorewalls-050
+  - 🇯🇵 JP | 🟢269ms | nomorewalls-051
+  - 🇯🇵 JP | 🟢271ms | nomorewalls-052
+  - 🇯🇵 JP | 🟢271ms | nomorewalls-053
+  - 🇯🇵 JP | 🟢271ms | nomorewalls-054
+  - 🇯🇵 JP | 🟢272ms | nomorewalls-055
+  - 🇯🇵 JP | 🟢272ms | nomorewalls-056
+  - 🇯🇵 JP | 🟡383ms | ermaozi-yaml-141
+  - 🇯🇵 JP | 🟡399ms | nomorewalls-143
+  - 🇯🇵 JP | 🟡574ms | mahdibland-167
+  - 🇯🇵 JP | 🟡706ms | nomorewalls-177
+  - 🇯🇵 JP | 🟡708ms | nomorewalls-179
+  - 🇯🇵 JP | 🟡785ms | nomorewalls-180
+  - 🇯🇵 JP | 🟡785ms | nomorewalls-181
+- name: 🇳🇱 NL
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
   proxies:
-  - 🇨🇦 CA | 🟢147ms | mahdibland-024
-  - 🇨🇦 CA | 🟡363ms | ermaozi-yaml-120
-  - 🇨🇦 CA | 🟡416ms | ermaozi-yaml-134
-  - 🇨🇦 CA | 🟡458ms | ermaozi-yaml-141
-  - 🇨🇦 CA | 🔴1507ms | ermaozi-yaml-186
-  - 🇨🇦 CA | 🔴2285ms | mahdibland-193
-- name: 🇸🇬 SG
+  - 🇳🇱 NL | 🟢277ms | mahdibland-057
+  - 🇳🇱 NL | 🟢281ms | mahdibland-yaml-058
+  - 🇳🇱 NL | 🟢298ms | mahdibland-063
+  - 🇳🇱 NL | 🟡304ms | ermaozi-yaml-066
+  - 🇳🇱 NL | 🟡306ms | ermaozi-yaml-067
+  - 🇳🇱 NL | 🟡310ms | mahdibland-069
+  - 🇳🇱 NL | 🟡317ms | ermaozi-yaml-072
+  - 🇳🇱 NL | 🟡321ms | ermaozi-yaml-073
+  - 🇳🇱 NL | 🟡322ms | ermaozi-yaml-075
+  - 🇳🇱 NL | 🟡325ms | ermaozi-yaml-081
+  - 🇳🇱 NL | 🟡326ms | ermaozi-yaml-082
+  - 🇳🇱 NL | 🟡326ms | ermaozi-yaml-083
+  - 🇳🇱 NL | 🟡326ms | ermaozi-yaml-084
+  - 🇳🇱 NL | 🟡329ms | ermaozi-yaml-090
+  - 🇳🇱 NL | 🟡337ms | ermaozi-yaml-099
+  - 🇳🇱 NL | 🟡340ms | ermaozi-yaml-105
+  - 🇳🇱 NL | 🟡346ms | ermaozi-yaml-114
+  - 🇳🇱 NL | 🟡358ms | mahdibland-132
+  - 🇳🇱 NL | 🟡512ms | ermaozi-yaml-160
+  - 🇳🇱 NL | 🔴2138ms | ermaozi-yaml-199
+- name: 🏳 XX
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
   proxies:
-  - 🇸🇬 SG | 🟡381ms | ermaozi-yaml-126
-  - 🇸🇬 SG | 🟡387ms | ermaozi-yaml-127
-  - 🇸🇬 SG | 🟡394ms | mahdibland-131
-  - 🇸🇬 SG | 🟡555ms | mahdibland-154
-  - 🇸🇬 SG | 🟡681ms | zhuhaiuk-170
-  - 🇸🇬 SG | 🔴2824ms | ermaozi-yaml-201
+  - 🏳 XX | 🟡342ms | v2rayfree-108
+  - 🏳 XX | 🟡345ms | v2rayfree-110
+  - 🏳 XX | 🟡347ms | v2rayfree-115
+  - 🏳 XX | 🟡351ms | v2rayfree-124
+  - 🏳 XX | 🟡356ms | v2rayfree-131
+  - 🏳 XX | 🟡437ms | ermaozi-yaml-150
+  - 🏳 XX | 🟡510ms | ermaozi-yaml-159
+  - 🏳 XX | 🟡513ms | ermaozi-yaml-161
+  - 🏳 XX | 🟡519ms | ermaozi-yaml-162
+  - 🏳 XX | 🟡611ms | ermaozi-yaml-173
+  - 🏳 XX | 🟡618ms | ermaozi-yaml-174
+  - 🏳 XX | 🟠819ms | ermaozi-yaml-183
+  - 🏳 XX | 🟠1149ms | ermaozi-yaml-189
+  - 🏳 XX | 🔴2112ms | v2rayfree-198
+- name: 🇩🇪 DE
+  type: url-test
+  url: https://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  proxies:
+  - 🇩🇪 DE | 🟢299ms | mahdibland-yaml-064
+  - 🇩🇪 DE | 🟡313ms | mahdibland-yaml-071
+  - 🇩🇪 DE | 🟡343ms | v2rayfree-109
+  - 🇩🇪 DE | 🟡345ms | v2rayfree-111
+  - 🇩🇪 DE | 🟡350ms | v2rayfree-121
+  - 🇩🇪 DE | 🟡351ms | v2rayfree-125
+  - 🇩🇪 DE | 🟡351ms | v2rayfree-126
+  - 🇩🇪 DE | 🟡372ms | ermaozi-yaml-135
+  - 🇩🇪 DE | 🟡418ms | ermaozi-yaml-146
+  - 🇩🇪 DE | 🟡489ms | ermaozi-yaml-156
+  - 🇩🇪 DE | 🟡536ms | v2rayfree-163
+  - 🇩🇪 DE | 🟡580ms | ermaozi-yaml-169
+  - 🇩🇪 DE | 🔴2957ms | ermaozi-202
 - name: 🇫🇷 FR
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
   proxies:
-  - 🇫🇷 FR | 🟡329ms | ermaozi-yaml-072
-  - 🇫🇷 FR | 🟡337ms | ermaozi-yaml-079
-  - 🇫🇷 FR | 🟡339ms | ermaozi-yaml-083
-  - 🇫🇷 FR | 🟡339ms | ermaozi-yaml-084
-  - 🇫🇷 FR | 🟡340ms | ermaozi-yaml-087
-- name: 🇹🇼 TW
+  - 🇫🇷 FR | 🟡328ms | ermaozi-yaml-088
+  - 🇫🇷 FR | 🟡333ms | ermaozi-yaml-095
+  - 🇫🇷 FR | 🟡334ms | ermaozi-yaml-096
+  - 🇫🇷 FR | 🟡335ms | ermaozi-yaml-098
+  - 🇫🇷 FR | 🟡339ms | ermaozi-yaml-103
+  - 🇫🇷 FR | 🟡341ms | ermaozi-yaml-107
+  - 🇫🇷 FR | 🟡469ms | ermaozi-yaml-153
+- name: 🇸🇬 SG
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
   proxies:
-  - 🇹🇼 TW | 🟡478ms | ermaozi-yaml-143
-  - 🇹🇼 TW | 🟡483ms | mfuu-yaml-145
-  - 🇹🇼 TW | 🟡537ms | ermaozi-152
+  - 🇸🇬 SG | 🟡372ms | mahdibland-136
+  - 🇸🇬 SG | 🟡378ms | ermaozi-yaml-138
+  - 🇸🇬 SG | 🟡381ms | ermaozi-yaml-140
+  - 🇸🇬 SG | 🟡398ms | mahdibland-142
+  - 🇸🇬 SG | 🟡494ms | ermaozi-yaml-157
+  - 🇸🇬 SG | 🟡589ms | mahdibland-172
+- name: 🇨🇦 CA
+  type: url-test
+  url: https://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  proxies:
+  - 🇨🇦 CA | 🟢150ms | mahdibland-018
+  - 🇨🇦 CA | 🟢156ms | ermaozi-yaml-023
+  - 🇨🇦 CA | 🟡631ms | ermaozi-yaml-175
+  - 🇨🇦 CA | 🟠1483ms | ermaozi-yaml-192
 - name: 🇨🇭 CH
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
   proxies:
-  - 🇨🇭 CH | 🟡345ms | ermaozi-yaml-101
-  - 🇨🇭 CH | 🟡349ms | ermaozi-yaml-106
-- name: 🇭🇰 HK
-  type: url-test
-  url: https://www.gstatic.com/generate_204
-  interval: 300
-  tolerance: 50
-  proxies:
-  - 🇭🇰 HK | 🟢295ms | ermaozi-yaml-042
-  - 🇭🇰 HK | 🔴2708ms | mahdibland-200
-- name: 🇭🇷 HR
-  type: url-test
-  url: https://www.gstatic.com/generate_204
-  interval: 300
-  tolerance: 50
-  proxies:
-  - 🇭🇷 HR | 🟡615ms | ermaozi-yaml-164
-  - 🇭🇷 HR | 🟠964ms | ermaozi-yaml-177
-- name: 🇮🇹 IT
-  type: url-test
-  url: https://www.gstatic.com/generate_204
-  interval: 300
-  tolerance: 50
-  proxies:
-  - 🇮🇹 IT | 🟡356ms | ermaozi-yaml-114
-  - 🇮🇹 IT | 🟡365ms | mahdibland-122
+  - 🇨🇭 CH | 🟡348ms | ermaozi-yaml-117
+  - 🇨🇭 CH | 🟡417ms | ermaozi-yaml-145
+  - 🇨🇭 CH | 🟡426ms | mahdibland-yaml-148
 - name: 🇰🇷 KR
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
   proxies:
-  - 🇰🇷 KR | 🟡479ms | mahdibland-144
-  - 🇰🇷 KR | 🟡613ms | ermaozi-yaml-163
-- name: 🇿🇦 ZA
-  type: url-test
-  url: https://www.gstatic.com/generate_204
-  interval: 300
-  tolerance: 50
-  proxies:
-  - 🇿🇦 ZA | 🟡590ms | ermaozi-yaml-158
-  - 🇿🇦 ZA | 🟠1050ms | ermaozi-yaml-180
+  - 🇰🇷 KR | 🟡355ms | ermaozi-yaml-130
+  - 🇰🇷 KR | 🟡479ms | mahdibland-155
+  - 🇰🇷 KR | 🔴1765ms | ermaozi-yaml-195
 - name: 🇦🇪 AE
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
   proxies:
-  - 🇦🇪 AE | 🟠811ms | ermaozi-yaml-174
+  - 🇦🇪 AE | 🟡800ms | ermaozi-yaml-182
+  - 🇦🇪 AE | 🟠826ms | ermaozi-yaml-184
 - name: 🇦🇹 AT
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
   proxies:
-  - 🇦🇹 AT | 🟡349ms | ermaozi-yaml-105
-- name: 🇫🇮 FI
+  - 🇦🇹 AT | 🟡350ms | ermaozi-yaml-122
+  - 🇦🇹 AT | 🟡374ms | ermaozi-yaml-137
+- name: 🇮🇹 IT
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
   proxies:
-  - 🇫🇮 FI | 🟡460ms | ermaozi-yaml-142
-- name: 🇮🇳 IN
-  type: url-test
-  url: https://www.gstatic.com/generate_204
-  interval: 300
-  tolerance: 50
-  proxies:
-  - 🇮🇳 IN | 🟠860ms | ermaozi-yaml-175
-- name: 🇷🇸 RS
-  type: url-test
-  url: https://www.gstatic.com/generate_204
-  interval: 300
-  tolerance: 50
-  proxies:
-  - 🇷🇸 RS | 🟡492ms | ermaozi-yaml-147
-- name: 🇷🇺 RU
-  type: url-test
-  url: https://www.gstatic.com/generate_204
-  interval: 300
-  tolerance: 50
-  proxies:
-  - 🇷🇺 RU | 🟡616ms | ermaozi-yaml-165
+  - 🇮🇹 IT | 🟡347ms | ermaozi-yaml-116
+  - 🇮🇹 IT | 🟡355ms | ermaozi-yaml-129
 - name: 🇸🇪 SE
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
   proxies:
-  - 🇸🇪 SE | 🟡604ms | ermaozi-yaml-162
-- name: 🇻🇳 VN
+  - 🇸🇪 SE | 🟡349ms | ermaozi-yaml-118
+  - 🇸🇪 SE | 🟡582ms | ermaozi-yaml-170
+- name: 🇹🇼 TW
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
   proxies:
-  - 🇻🇳 VN | 🟡420ms | ermaozi-yaml-135
+  - 🇹🇼 TW | 🟡478ms | mfuu-yaml-154
+  - 🇹🇼 TW | 🟠1488ms | ermaozi-yaml-193
+- name: 🇿🇦 ZA
+  type: url-test
+  url: https://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  proxies:
+  - 🇿🇦 ZA | 🟡579ms | ermaozi-yaml-168
+  - 🇿🇦 ZA | 🟡589ms | ermaozi-yaml-171
+- name: 🇫🇮 FI
+  type: url-test
+  url: https://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  proxies:
+  - 🇫🇮 FI | 🟠924ms | ermaozi-yaml-188
+- name: 🇭🇰 HK
+  type: url-test
+  url: https://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  proxies:
+  - 🇭🇰 HK | 🟠873ms | mahdibland-yaml-187
+- name: 🇮🇳 IN
+  type: url-test
+  url: https://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  proxies:
+  - 🇮🇳 IN | 🟠1268ms | ermaozi-yaml-190
+- name: 🇷🇺 RU
+  type: url-test
+  url: https://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  proxies:
+  - 🇷🇺 RU | 🟡708ms | ermaozi-yaml-178
 rules:
 - GEOIP,LAN,🌍 全球直连,no-resolve
 - GEOIP,CN,🌍 全球直连
